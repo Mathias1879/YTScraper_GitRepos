@@ -1,0 +1,1041 @@
+{
+  "generated": "2025-12-30T17:57:26.486950",
+  "total_repos": 70,
+  "repositories": {
+    "5ocworkshop/bgraph": {
+      "name": "5ocworkshop/bgraph",
+      "url": "https://github.com/5ocworkshop/bgraph",
+      "description": "A smooth graphing widget for ratatui based on the braille character graphs featured in `btop`",
+      "stars": 25,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "AnmolSaini16/mapcn": {
+      "name": "AnmolSaini16/mapcn",
+      "url": "https://github.com/AnmolSaini16/mapcn",
+      "description": "Beautiful map components. 100% Free, Zero config, one command setup.",
+      "stars": 606,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Athou/commafeed": {
+      "name": "Athou/commafeed",
+      "url": "https://github.com/Athou/commafeed",
+      "description": "Google Reader inspired self-hosted personal RSS reader.",
+      "stars": 3300,
+      "language": "",
+      "topics": [
+        "java",
+        "rss",
+        "rss-reader",
+        "self-hosted",
+        "web-application"
+      ],
+      "last_updated": ""
+    },
+    "BlessedRebuS/Krawl": {
+      "name": "BlessedRebuS/Krawl",
+      "url": "https://github.com/BlessedRebuS/Krawl",
+      "description": "Krawl is a lightweight cloud native deception server and anti-crawler that creates fake web applications with low-hanging vulnerabilities and realistic, randomly generated decoy data",
+      "stars": 165,
+      "language": "",
+      "topics": [
+        "kubernetes",
+        "crawler",
+        "spider",
+        "honeypot",
+        "cloud-native",
+        "deception",
+        "anti-crawling"
+      ],
+      "last_updated": ""
+    },
+    "Dennis960/BackApp": {
+      "name": "Dennis960/BackApp",
+      "url": "https://github.com/Dennis960/BackApp",
+      "description": "UI for Backup automation over SSH, replacing custom shell scripts and cron configurations, as a binary < 50 MB",
+      "stars": 158,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Doriandarko/gemini-writer": {
+      "name": "Doriandarko/gemini-writer",
+      "url": "https://github.com/Doriandarko/gemini-writer",
+      "description": "AI writing agent powered by gemini 3 flash - autonomously creates novels and stories with deep reasoning",
+      "stars": 220,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Finsys/dockhand": {
+      "name": "Finsys/dockhand",
+      "url": "https://github.com/Finsys/dockhand",
+      "description": "Dockhand - Docker management you will like.",
+      "stars": 171,
+      "language": "",
+      "topics": [
+        "docker",
+        "dockerfile",
+        "docker-compose",
+        "dockerr-management"
+      ],
+      "last_updated": ""
+    },
+    "HKUDS/DeepTutor": {
+      "name": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "\"DeepTutor: AI-Powered Personalized Learning Assistant\"",
+      "stars": 688,
+      "language": "",
+      "topics": [
+        "knowledge-graph",
+        "interactive-learning",
+        "multi-agent-systems",
+        "ai-agents",
+        "rag",
+        "ai-assistant",
+        "large-language-models",
+        "ai-tutor",
+        "idea-generation",
+        "deepresearch"
+      ],
+      "last_updated": ""
+    },
+    "IIIIQIIII/DramaBench": {
+      "name": "IIIIQIIII/DramaBench",
+      "url": "https://github.com/IIIIQIIII/DramaBench",
+      "description": "A six-dimensional evaluation framework for drama script continuation with interactive leaderboard and case studies",
+      "stars": 78,
+      "language": "",
+      "topics": [
+        "nlp",
+        "benchmark",
+        "leaderboard",
+        "drama"
+      ],
+      "last_updated": ""
+    },
+    "Imetomi/retro-futuristic-ui-design": {
+      "name": "Imetomi/retro-futuristic-ui-design",
+      "url": "https://github.com/Imetomi/retro-futuristic-ui-design",
+      "description": "Creating web-based retro effects is quite hard, use this for inspiration",
+      "stars": 82,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Kevin-thu/StoryMem": {
+      "name": "Kevin-thu/StoryMem",
+      "url": "https://github.com/Kevin-thu/StoryMem",
+      "description": "Official code for StoryMem: Multi-shot Long Video Storytelling with Memory",
+      "stars": 443,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "LemonHX/Xmas.JS": {
+      "name": "LemonHX/Xmas.JS",
+      "url": "https://github.com/LemonHX/Xmas.JS",
+      "description": "Xmas.JS is a lightweight, high-performance JavaScript/TypeScript runtime",
+      "stars": 240,
+      "language": "",
+      "topics": [
+        "javascript",
+        "rust",
+        "typescript",
+        "serverless",
+        "jsx",
+        "transpiler",
+        "xmas",
+        "javascript-runtime",
+        "quickjs-ng"
+      ],
+      "last_updated": ""
+    },
+    "MightyMoud/sidekick": {
+      "name": "MightyMoud/sidekick",
+      "url": "https://github.com/MightyMoud/sidekick",
+      "description": "Bare metal to production ready in mins; your own fly server on your VPS.",
+      "stars": 7200,
+      "language": "",
+      "topics": [
+        "heroku",
+        "deployment",
+        "self-hosted",
+        "vps-admin",
+        "self-hosting",
+        "self-host",
+        "vps-setup",
+        "selfhosting",
+        "vps-ubuntu",
+        "vps-server"
+      ],
+      "last_updated": ""
+    },
+    "Notifuse/notifuse": {
+      "name": "Notifuse/notifuse",
+      "url": "https://github.com/Notifuse/notifuse",
+      "description": "Notifuse is an open-source & modern emailing platform",
+      "stars": 1600,
+      "language": "",
+      "topics": [
+        "api",
+        "email",
+        "self-hosted",
+        "newsletter",
+        "transactional",
+        "mailing-list"
+      ],
+      "last_updated": ""
+    },
+    "RackulaLives/Rackula": {
+      "name": "RackulaLives/Rackula",
+      "url": "https://github.com/RackulaLives/Rackula",
+      "description": "Drag and drop rack visualizer",
+      "stars": 255,
+      "language": "",
+      "topics": [
+        "rack",
+        "drag-and-drop",
+        "svelte",
+        "homelab",
+        "self-host",
+        "server-rack"
+      ],
+      "last_updated": ""
+    },
+    "RanvirRox/EkaKey-autocorrect-globally": {
+      "name": "RanvirRox/EkaKey-autocorrect-globally",
+      "url": "https://github.com/RanvirRox/EkaKey-autocorrect-globally",
+      "description": "A autoCorrect for Windows PC that works Globally and System-wide with UI",
+      "stars": 67,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Sharp-ML/SHARP-ML": {
+      "name": "Sharp-ML/SHARP-ML",
+      "url": "https://github.com/Sharp-ML/SHARP-ML",
+      "description": "A web application that converts any image into an interactive 3D scene using Apple's SHARP model for Gaussian splatting.https://sharp-ml.vercel.app/",
+      "stars": 85,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "SimplePhotoGallery/core": {
+      "name": "SimplePhotoGallery/core",
+      "url": "https://github.com/SimplePhotoGallery/core",
+      "description": "Create beautiful photo galleries from collections in 1 minute",
+      "stars": 71,
+      "language": "",
+      "topics": [
+        "gallery",
+        "photography",
+        "photo",
+        "self-host"
+      ],
+      "last_updated": ""
+    },
+    "Smaug6739/Alexandrie": {
+      "name": "Smaug6739/Alexandrie",
+      "url": "https://github.com/Smaug6739/Alexandrie",
+      "description": "Alexandrie is a fast, modern, and open-source web application for Markdown note taking, designed for students, creators, and knowledge workers seeking a productive and flexible tool. Build structured notes using an extended Markdown syntax, organize them with workspaces and categories, and work seamlessly both online and offline.",
+      "stars": 978,
+      "language": "",
+      "topics": [
+        "go",
+        "editor",
+        "markdown",
+        "golang",
+        "productivity",
+        "vue",
+        "organization",
+        "notes",
+        "nuxt",
+        "self-hosted"
+      ],
+      "last_updated": ""
+    },
+    "Taskosaur/Taskosaur": {
+      "name": "Taskosaur/Taskosaur",
+      "url": "https://github.com/Taskosaur/Taskosaur",
+      "description": "Open Source Project Management with Conversational AI Task Execution. Built for teams who want conversational workflow management alongside traditional PM features. Self-hostable with modular architecture.",
+      "stars": 319,
+      "language": "",
+      "topics": [
+        "nodejs",
+        "productivity",
+        "typescript",
+        "nextjs",
+        "self-hosted",
+        "project-management",
+        "sprint-planning",
+        "kanban-board",
+        "workflow-automation",
+        "business-tools"
+      ],
+      "last_updated": ""
+    },
+    "Tiendil/feeds.fun": {
+      "name": "Tiendil/feeds.fun",
+      "url": "https://github.com/Tiendil/feeds.fun",
+      "description": "News reader with tags, scoring, and AI",
+      "stars": 326,
+      "language": "",
+      "topics": [
+        "rss",
+        "news",
+        "tags",
+        "rss-reader",
+        "tagging",
+        "news-aggregator",
+        "feed-reader",
+        "self-hosted",
+        "feed",
+        "rss-aggregator"
+      ],
+      "last_updated": ""
+    },
+    "Volmarg/personal-management-system": {
+      "name": "Volmarg/personal-management-system",
+      "url": "https://github.com/Volmarg/personal-management-system",
+      "description": "Your web application for managing personal data. personal.management.system.inbox@gmail.com",
+      "stars": 3700,
+      "language": "",
+      "topics": [
+        "javascript",
+        "html",
+        "personal-site",
+        "productivity",
+        "php",
+        "cms",
+        "awesome",
+        "privacy",
+        "symfony",
+        "mit"
+      ],
+      "last_updated": ""
+    },
+    "abhishekkrthakur/NyRAG": {
+      "name": "abhishekkrthakur/NyRAG",
+      "url": "https://github.com/abhishekkrthakur/NyRAG",
+      "description": "advanced, scalable, no-code RAG",
+      "stars": 254,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "abusoww/tuxmate": {
+      "name": "abusoww/tuxmate",
+      "url": "https://github.com/abusoww/tuxmate",
+      "description": "THE MISSING BULK APP INSTALLER FOR LINUX",
+      "stars": 841,
+      "language": "",
+      "topics": [
+        "linux",
+        "web",
+        "tool"
+      ],
+      "last_updated": ""
+    },
+    "ahmetb/Iris": {
+      "name": "ahmetb/Iris",
+      "url": "https://github.com/ahmetb/Iris",
+      "description": "Webcam mirror window for macOS",
+      "stars": 37,
+      "language": "",
+      "topics": [
+        "macos",
+        "webcam",
+        "pearl",
+        "webcam-viewer",
+        "hand-mirror"
+      ],
+      "last_updated": ""
+    },
+    "amilich/isometric-city": {
+      "name": "amilich/isometric-city",
+      "url": "https://github.com/amilich/isometric-city",
+      "description": "IsoCity: City building simulation game.",
+      "stars": 1300,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "andrii-kryvoviaz/slink": {
+      "name": "andrii-kryvoviaz/slink",
+      "url": "https://github.com/andrii-kryvoviaz/slink",
+      "description": "Self-hosted image sharing service",
+      "stars": 1300,
+      "language": "",
+      "topics": [
+        "gallery",
+        "images",
+        "hosting",
+        "self-hosted",
+        "share-image"
+      ],
+      "last_updated": ""
+    },
+    "antonmedv/textarea": {
+      "name": "antonmedv/textarea",
+      "url": "https://github.com/antonmedv/textarea",
+      "description": "A minimalist text editor that lives in URL",
+      "stars": 1200,
+      "language": "",
+      "topics": [
+        "notes",
+        "text-editor",
+        "minimalistic"
+      ],
+      "last_updated": ""
+    },
+    "bellard/mquickjs": {
+      "name": "bellard/mquickjs",
+      "url": "https://github.com/bellard/mquickjs",
+      "description": "Public repository of the Micro QuickJS Javascript Engine",
+      "stars": 4800,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "bert-mccutchen/oak": {
+      "name": "bert-mccutchen/oak",
+      "url": "https://github.com/bert-mccutchen/oak",
+      "description": "A simple homepage for self-hosters.",
+      "stars": 38,
+      "language": "",
+      "topics": [
+        "homepage",
+        "self-hosted",
+        "startpage",
+        "theming",
+        "wisdom"
+      ],
+      "last_updated": ""
+    },
+    "connorgallopo/Tracearr": {
+      "name": "connorgallopo/Tracearr",
+      "url": "https://github.com/connorgallopo/Tracearr",
+      "description": "Tracearr is a streaming access manager for Plex, Jellyfin and Emby servers. It answers the question every server owner eventually asks: \"Who's actually using my server, and are they sharing their login?\"",
+      "stars": 700,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "danieldev23/trafexia": {
+      "name": "danieldev23/trafexia",
+      "url": "https://github.com/danieldev23/trafexia",
+      "description": "Trafexia - Mobile Traffic Interceptor",
+      "stars": 516,
+      "language": "",
+      "topics": [
+        "traffic-analysis",
+        "interceptor"
+      ],
+      "last_updated": ""
+    },
+    "emerysilb/immibridge": {
+      "name": "emerysilb/immibridge",
+      "url": "https://github.com/emerysilb/immibridge",
+      "description": "Desktop app for copying and syncing an apple photo library to immich.",
+      "stars": 92,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "emiliioaguirre/youtube-live-tts": {
+      "name": "emiliioaguirre/youtube-live-tts",
+      "url": "https://github.com/emiliioaguirre/youtube-live-tts",
+      "description": "Real-time TTS for YouTube live streams.",
+      "stars": 60,
+      "language": "",
+      "topics": [
+        "text-to-speech",
+        "ai",
+        "livestream",
+        "elevenlabs"
+      ],
+      "last_updated": ""
+    },
+    "f1shy-dev/distracted": {
+      "name": "f1shy-dev/distracted",
+      "url": "https://github.com/f1shy-dev/distracted",
+      "description": "blocks distracting websites! annoy you to get back on them...",
+      "stars": 166,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "hooosberg/WitNote": {
+      "name": "hooosberg/WitNote",
+      "url": "https://github.com/hooosberg/WitNote",
+      "description": "WitNote is a local-first AI writing companion for macOS and Windows.",
+      "stars": 288,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "ikwerre-dev/EmojiDB": {
+      "name": "ikwerre-dev/EmojiDB",
+      "url": "https://github.com/ikwerre-dev/EmojiDB",
+      "description": "Database, but encrypted using emojis",
+      "stars": 85,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "investbrainapp/investbrain": {
+      "name": "investbrainapp/investbrain",
+      "url": "https://github.com/investbrainapp/investbrain",
+      "description": "Smart LLM-enabled investment tracker that consolidates and monitors market performance across your different brokerages",
+      "stars": 672,
+      "language": "",
+      "topics": [
+        "portfolio",
+        "stocks",
+        "self-host"
+      ],
+      "last_updated": ""
+    },
+    "jeffvli/feishin": {
+      "name": "jeffvli/feishin",
+      "url": "https://github.com/jeffvli/feishin",
+      "description": "A modern self-hosted music player.",
+      "stars": 6000,
+      "language": "",
+      "topics": [
+        "music-player",
+        "self-hosted",
+        "subsonic",
+        "jellyfin",
+        "navidrome"
+      ],
+      "last_updated": ""
+    },
+    "jvdillon/netv": {
+      "name": "jvdillon/netv",
+      "url": "https://github.com/jvdillon/netv",
+      "description": "neTV - IPTV in your Browser & Transcoding on your Server",
+      "stars": 139,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "karakeep-app/karakeep": {
+      "name": "karakeep-app/karakeep",
+      "url": "https://github.com/karakeep-app/karakeep",
+      "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
+      "stars": 22300,
+      "language": "",
+      "topics": [
+        "react-native",
+        "nextjs",
+        "bookmarks",
+        "self-hosted",
+        "read-it-later",
+        "bookmarks-manager",
+        "bookmark-manager"
+      ],
+      "last_updated": ""
+    },
+    "kebo-ai/kebo": {
+      "name": "kebo-ai/kebo",
+      "url": "https://github.com/kebo-ai/kebo",
+      "description": "A beautiful, multi-language budgeting app for iOS & Android. Track transactions, manage accounts, and take control of your finances.",
+      "stars": 36,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "kstonekuan/tambourine-voice": {
+      "name": "kstonekuan/tambourine-voice",
+      "url": "https://github.com/kstonekuan/tambourine-voice",
+      "description": "Your personal voice interface into any app. Speak naturally and your words appear wherever your cursor is, with fully customizable AI voice dictation. Open source alternative to Wispr Flow.",
+      "stars": 182,
+      "language": "",
+      "topics": [
+        "python",
+        "rust",
+        "typescript",
+        "whisper",
+        "tauri",
+        "voice-ai",
+        "pipecat"
+      ],
+      "last_updated": ""
+    },
+    "kubeden/clopus-watcher": {
+      "name": "kubeden/clopus-watcher",
+      "url": "https://github.com/kubeden/clopus-watcher",
+      "description": "An autonomous 24/7 on-call engineer in the form of a Claude Code living in a cronjob.",
+      "stars": 215,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "kylehowells/swift-justhtml": {
+      "name": "kylehowells/swift-justhtml",
+      "url": "https://github.com/kylehowells/swift-justhtml",
+      "description": "Swift-JustHTML a Swift port of EmilStenstrom/justhtml by implementing 100% html5 spec compliant parsing of html documents in pure Swift",
+      "stars": 64,
+      "language": "",
+      "topics": [
+        "html",
+        "swift",
+        "parser",
+        "html5",
+        "parser-library",
+        "swift5",
+        "swift6"
+      ],
+      "last_updated": ""
+    },
+    "leerob/pixo": {
+      "name": "leerob/pixo",
+      "url": "https://github.com/leerob/pixo",
+      "description": "High-performance image compression library written in Rust.",
+      "stars": 244,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "letieu/jira.nvim": {
+      "name": "letieu/jira.nvim",
+      "url": "https://github.com/letieu/jira.nvim",
+      "description": "I got tired of opening my browser for Jira",
+      "stars": 134,
+      "language": "",
+      "topics": [
+        "jira",
+        "neovim",
+        "neovim-plugin"
+      ],
+      "last_updated": ""
+    },
+    "luxury-yacht/app": {
+      "name": "luxury-yacht/app",
+      "url": "https://github.com/luxury-yacht/app",
+      "description": "Luxury Yacht - Sail the seas of Kubernetes in style!",
+      "stars": 77,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "melodee-project/melodee": {
+      "name": "melodee-project/melodee",
+      "url": "https://github.com/melodee-project/melodee",
+      "description": "Industrial grade self-hosted streaming music server.",
+      "stars": 36,
+      "language": "",
+      "topics": [
+        "streamer",
+        "media-server",
+        "self-hosted",
+        "streaming-api",
+        "subsonic",
+        "music-streaming",
+        "music-server",
+        "scrobbling",
+        "homelab",
+        "supersonic"
+      ],
+      "last_updated": ""
+    },
+    "meodai/dittoTones": {
+      "name": "meodai/dittoTones",
+      "url": "https://github.com/meodai/dittoTones",
+      "description": "Transform any color into a full palette by copying the perceptual DNA of Tailwind, Radix, and other design systems",
+      "stars": 77,
+      "language": "",
+      "topics": [
+        "color",
+        "colour",
+        "tailwind",
+        "tailwindcss",
+        "radix-ui"
+      ],
+      "last_updated": ""
+    },
+    "moayuisuda/two-moons": {
+      "name": "moayuisuda/two-moons",
+      "url": "https://github.com/moayuisuda/two-moons",
+      "description": "\ud83c\udf19 Powerful and Interactive Music Learning Platform.",
+      "stars": 59,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "nguyenphutrong/quotio": {
+      "name": "nguyenphutrong/quotio",
+      "url": "https://github.com/nguyenphutrong/quotio",
+      "description": "Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qwen, and Antigravity subscriptions \u2013 with real-time quota tracking and smart auto-failover for AI coding tools like Claude Code, OpenCode, and Droid.",
+      "stars": 1400,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "pierridotite/stonks-dashboard": {
+      "name": "pierridotite/stonks-dashboard",
+      "url": "https://github.com/pierridotite/stonks-dashboard",
+      "description": "A cyberpunk-style, real-time financial monitor that runs directly in the terminal. It visualizes cryptocurrency and stock market data using ASCII charts and dynamic coloring.",
+      "stars": 148,
+      "language": "",
+      "topics": [
+        "cli",
+        "finance",
+        "data",
+        "real-time",
+        "terminal",
+        "dashboard",
+        "trading",
+        "market",
+        "tui",
+        "market-data"
+      ],
+      "last_updated": ""
+    },
+    "popovicu/ultimate-linux": {
+      "name": "popovicu/ultimate-linux",
+      "url": "https://github.com/popovicu/ultimate-linux",
+      "description": "The Ultimate Linux micro distribution written in JavaScript! A very functional minimal userspace for Linux written in... pure JavaScript! Not quite, but almost. It's good, I promise!",
+      "stars": 235,
+      "language": "",
+      "topics": [
+        "javascript",
+        "c",
+        "go",
+        "linux",
+        "rust",
+        "haskell",
+        "typescript",
+        "abi"
+      ],
+      "last_updated": ""
+    },
+    "pranshuparmar/witr": {
+      "name": "pranshuparmar/witr",
+      "url": "https://github.com/pranshuparmar/witr",
+      "description": "Why is this running?",
+      "stars": 7300,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "ridafkih/keeper.sh": {
+      "name": "ridafkih/keeper.sh",
+      "url": "https://github.com/ridafkih/keeper.sh",
+      "description": "A monorepository for (time)keeper\u2014an open-source calendar synchronization and booking tool.",
+      "stars": 244,
+      "language": "",
+      "topics": [
+        "sync",
+        "typescript",
+        "calendar",
+        "nextjs",
+        "ical",
+        "ics",
+        "bun"
+      ],
+      "last_updated": ""
+    },
+    "rommapp/romm": {
+      "name": "rommapp/romm",
+      "url": "https://github.com/rommapp/romm",
+      "description": "A beautiful, powerful, self-hosted rom manager and player.",
+      "stars": 7400,
+      "language": "",
+      "topics": [
+        "open-source",
+        "emulation",
+        "self-hosted",
+        "retrogaming",
+        "rommapp"
+      ],
+      "last_updated": ""
+    },
+    "rufftruffles/spameater": {
+      "name": "rufftruffles/spameater",
+      "url": "https://github.com/rufftruffles/spameater",
+      "description": "Secure temporary email service with auto-deletion. ModSecurity WAF protected.",
+      "stars": 172,
+      "language": "",
+      "topics": [
+        "nodejs",
+        "security",
+        "privacy",
+        "mail",
+        "email",
+        "disposable-email",
+        "self-hosted",
+        "smtp",
+        "haraka",
+        "temporary-email"
+      ],
+      "last_updated": ""
+    },
+    "sammwyy/NRelay": {
+      "name": "sammwyy/NRelay",
+      "url": "https://github.com/sammwyy/NRelay",
+      "description": "W.I.P Ngrok Alternative: Self-hosted and open-source OOB reverse tunnel (TCP/UDP/SNI/HTTP/MC)",
+      "stars": 86,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "secluso/secluso": {
+      "name": "secluso/secluso",
+      "url": "https://github.com/secluso/secluso",
+      "description": "A privacy-preserving home security camera that uses end-to-end encryption. (Secluso was previously named Privastead.)",
+      "stars": 1100,
+      "language": "",
+      "topics": [
+        "alternative",
+        "security",
+        "privacy",
+        "camera",
+        "home",
+        "raspberrypi",
+        "ip-camera",
+        "self-hosted",
+        "pi",
+        "ring"
+      ],
+      "last_updated": ""
+    },
+    "siinghd/yourinfo": {
+      "name": "siinghd/yourinfo",
+      "url": "https://github.com/siinghd/yourinfo",
+      "description": "Real-time browser fingerprinting demo with cross-browser tracking, behavioral analysis, Grok AI profiling, and interactive 3D globe visualization",
+      "stars": 291,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "steipete/summarize": {
+      "name": "steipete/summarize",
+      "url": "https://github.com/steipete/summarize",
+      "description": "Point at any URL or file. Get the gist.",
+      "stars": 477,
+      "language": "",
+      "topics": [
+        "cli",
+        "typescript",
+        "ai",
+        "summarize"
+      ],
+      "last_updated": ""
+    },
+    "symbolicsoft/folder.zone": {
+      "name": "symbolicsoft/folder.zone",
+      "url": "https://github.com/symbolicsoft/folder.zone",
+      "description": "Share end-to-end encrypted folders live",
+      "stars": 74,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "sysadminsmedia/homebox": {
+      "name": "sysadminsmedia/homebox",
+      "url": "https://github.com/sysadminsmedia/homebox",
+      "description": "A continuation of HomeBox the inventory and organization system built for the Home User",
+      "stars": 4700,
+      "language": "",
+      "topics": [
+        "inventory",
+        "selfhosted",
+        "hacktoberfest",
+        "homebox"
+      ],
+      "last_updated": ""
+    },
+    "technomancer702/nodecast-tv": {
+      "name": "technomancer702/nodecast-tv",
+      "url": "https://github.com/technomancer702/nodecast-tv",
+      "description": "A self-hosted web application that lets you stream Live TV, Movies, and Series from your Xtream Codes or M3U provider directly in your browser. It's built with performance in mind and handles large libraries smoothly.",
+      "stars": 497,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "tianchangNorth/pocket-mocker": {
+      "name": "tianchangNorth/pocket-mocker",
+      "url": "https://github.com/tianchangNorth/pocket-mocker",
+      "description": "In-page HTTP controller for frontend development. Intercept, modify, and simulate API responses directly in the browser.",
+      "stars": 501,
+      "language": "",
+      "topics": [
+        "javascript",
+        "mock",
+        "api",
+        "http",
+        "typescript",
+        "web",
+        "vue",
+        "proxy",
+        "devtools",
+        "svelte"
+      ],
+      "last_updated": ""
+    },
+    "tobi/AudioPriorityBar": {
+      "name": "tobi/AudioPriorityBar",
+      "url": "https://github.com/tobi/AudioPriorityBar",
+      "description": "A native macOS menu bar app for managing audio device priorities",
+      "stars": 438,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "validatedev/BrewServicesManager": {
+      "name": "validatedev/BrewServicesManager",
+      "url": "https://github.com/validatedev/BrewServicesManager",
+      "description": "A macOS menu bar app for managing Homebrew services",
+      "stars": 76,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "voidauth/voidauth": {
+      "name": "voidauth/voidauth",
+      "url": "https://github.com/voidauth/voidauth",
+      "description": "Single Sign-On for Your Self-Hosted Universe",
+      "stars": 1400,
+      "language": "",
+      "topics": [
+        "docker",
+        "security",
+        "authentication",
+        "selfhosted",
+        "sso",
+        "oidc",
+        "oidc-provider",
+        "proxy-auth"
+      ],
+      "last_updated": ""
+    },
+    "wizarrrr/wizarr": {
+      "name": "wizarrrr/wizarr",
+      "url": "https://github.com/wizarrrr/wizarr",
+      "description": "Wizarr is an advanced user invitation and management system for Jellyfin, Plex, Emby etc.",
+      "stars": 2500,
+      "language": "",
+      "topics": [
+        "plex",
+        "management",
+        "selfhosted",
+        "user",
+        "emby",
+        "inviter",
+        "jellyfin"
+      ],
+      "last_updated": ""
+    }
+  },
+  "video_mapping": {
+    "GitHub Trending Today #16: NodeCast TV, mapcn, TuxMate, Keeper, chess-tui, Rackula, BackApp, witr": {
+      "url": "https://www.youtube.com/watch?v=TEFl-vVbHrE",
+      "repos": [
+        "Sharp-ML/SHARP-ML",
+        "tianchangNorth/pocket-mocker",
+        "meodai/dittoTones",
+        "ridafkih/keeper.sh",
+        "HKUDS/DeepTutor",
+        "5ocworkshop/bgraph",
+        "rcarmo/PhotosExpor",
+        "thomas-mauran/chess-tu",
+        "popovicu/ultimate-linux",
+        "emiliioaguirre/youtube-live-tts",
+        "RackulaLives/Rackula",
+        "letieu/jira.nvim",
+        "k1LoW/git-w",
+        "technomancer702/nodecast-tv",
+        "nguyenphutrong/quotio",
+        "Dennis960/BackApp",
+        "AnmolSaini16/mapcn",
+        "kavehtehrani/cloudflare-speed-cl",
+        "pranshuparmar/witr",
+        "f1shy-dev/distracted",
+        "chrisgreg/fy",
+        "abusoww/tuxmate",
+        "RanvirRox/EkaKey-autocorrect-globally",
+        "moayuisuda/two-moons",
+        "ikwerre-dev/EmojiDB",
+        "kubeden/clopus-watcher",
+        "tobi/AudioPriorityBar",
+        "emerysilb/immibridge",
+        "Finsys/dockhand",
+        "jvdillon/netv"
+      ]
+    },
+    "GitHub Trending Weekly #16: IsoCity, Trafexia, unredact, MicroQuickJS, StoryMem, Kaset, Tambourine": {
+      "url": "https://www.youtube.com/watch?v=cnrbKwpOiCk",
+      "repos": [
+        "0x0funky/audioghost-a",
+        "antonmedv/textarea",
+        "luxury-yacht/app",
+        "FunAudioLLM/Fun-Audio-Cha",
+        "sammwyy/NRelay",
+        "hooosberg/WitNote",
+        "Kevin-thu/StoryMem",
+        "Doriandarko/gemini-writer",
+        "sozercan/kase",
+        "eyeblech/cinecl",
+        "leerob/pixo",
+        "IIIIQIIII/DramaBench",
+        "kstonekuan/tambourine-voice",
+        "steipete/summarize",
+        "Imetomi/retro-futuristic-ui-design",
+        "LemonHX/Xmas.JS",
+        "leedrake5/unredac",
+        "kebo-ai/kebo",
+        "validatedev/BrewServicesManager",
+        "siinghd/yourinfo",
+        "amilich/isometric-city",
+        "bellard/mquickjs",
+        "abhishekkrthakur/NyRAG",
+        "kylehowells/swift-justhtml",
+        "danieldev23/trafexia",
+        "BlessedRebuS/Krawl",
+        "symbolicsoft/folder.zone",
+        "ahmetb/Iris",
+        "shaankhosla/repea"
+      ]
+    },
+    "27 Trending Self-Hosted Projects on GitHub You NEED to Try": {
+      "url": "https://www.youtube.com/watch?v=5m9A3mBd4wA",
+      "repos": [
+        "rufftruffles/spameater",
+        "pierridotite/stonks-dashboard",
+        "andrii-kryvoviaz/slink",
+        "evroon/bracke",
+        "connorgallopo/Tracearr",
+        "wizarrrr/wizarr",
+        "Smaug6739/Alexandrie",
+        "secluso/secluso",
+        "karakeep-app/karakeep",
+        "Volmarg/personal-management-system",
+        "sysadminsmedia/homebox",
+        "Notifuse/notifuse",
+        "melodee-project/melodee",
+        "Taskosaur/Taskosaur",
+        "mayswind/ezbookkeepin",
+        "SimplePhotoGallery/core",
+        "investbrainapp/investbrain",
+        "MightyMoud/sidekick",
+        "Tiendil/feeds.fun",
+        "bert-mccutchen/oak",
+        "voidauth/voidauth",
+        "rommapp/romm",
+        "Athou/commafeed",
+        "jeffvli/feishin",
+        "tsirysndr/rockbox-z",
+        "FOSSBilling/FOSSBillin",
+        "nook24/lagiden"
+      ]
+    }
+  }
+}

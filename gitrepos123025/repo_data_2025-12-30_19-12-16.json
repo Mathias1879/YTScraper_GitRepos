@@ -1,0 +1,3131 @@
+{
+  "generated": "2025-12-30T19:12:16.941484",
+  "total_repos": 209,
+  "repositories": {
+    "0x77dev/pdf-sign": {
+      "name": "0x77dev/pdf-sign",
+      "url": "https://github.com/0x77dev/pdf-sign",
+      "description": "PDF signing utility supporting GPG and Sigstore (Google, GitHub, Microsoft accounts / keyless OIDC) signatures, multi-party signing, making it easy to sign and verify documents without heavyweight PDF signing stacks, making your PDFs authentic, tamper-proof, fully compatible with regular readers; all while costing zero-dollars to use.",
+      "stars": 57,
+      "language": "",
+      "topics": [
+        "rust",
+        "pdf",
+        "nix",
+        "pgp",
+        "gnupg",
+        "yubikey",
+        "gpg",
+        "smartcard",
+        "digital-signature",
+        "openpgp"
+      ],
+      "last_updated": ""
+    },
+    "5ocworkshop/bgraph": {
+      "name": "5ocworkshop/bgraph",
+      "url": "https://github.com/5ocworkshop/bgraph",
+      "description": "A smooth graphing widget for ratatui based on the braille character graphs featured in `btop`",
+      "stars": 25,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Ami3466/tomcp": {
+      "name": "Ami3466/tomcp",
+      "url": "https://github.com/Ami3466/tomcp",
+      "description": "Turn any website or doc into an MCP server",
+      "stars": 163,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "AnmolSaini16/mapcn": {
+      "name": "AnmolSaini16/mapcn",
+      "url": "https://github.com/AnmolSaini16/mapcn",
+      "description": "Beautiful map components. 100% Free, Zero config, one command setup.",
+      "stars": 609,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "ArtificialAnalysis/Stirrup": {
+      "name": "ArtificialAnalysis/Stirrup",
+      "url": "https://github.com/ArtificialAnalysis/Stirrup",
+      "description": "The lightweight framework for building agents",
+      "stars": 203,
+      "language": "",
+      "topics": [
+        "ai",
+        "agents",
+        "ai-agents",
+        "ai-agent"
+      ],
+      "last_updated": ""
+    },
+    "AshkanYarmoradi/go-invoice-ninja": {
+      "name": "AshkanYarmoradi/go-invoice-ninja",
+      "url": "https://github.com/AshkanYarmoradi/go-invoice-ninja",
+      "description": "Go SDK for Invoice Ninja API - payments, invoices, clients, webhooks with retry & rate limiting",
+      "stars": 142,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Athou/commafeed": {
+      "name": "Athou/commafeed",
+      "url": "https://github.com/Athou/commafeed",
+      "description": "Google Reader inspired self-hosted personal RSS reader.",
+      "stars": 3300,
+      "language": "",
+      "topics": [
+        "java",
+        "rss",
+        "rss-reader",
+        "self-hosted",
+        "web-application"
+      ],
+      "last_updated": ""
+    },
+    "BlessedRebuS/Krawl": {
+      "name": "BlessedRebuS/Krawl",
+      "url": "https://github.com/BlessedRebuS/Krawl",
+      "description": "Krawl is a lightweight cloud native deception server and anti-crawler that creates fake web applications with low-hanging vulnerabilities and realistic, randomly generated decoy data",
+      "stars": 165,
+      "language": "",
+      "topics": [
+        "kubernetes",
+        "crawler",
+        "spider",
+        "honeypot",
+        "cloud-native",
+        "deception",
+        "anti-crawling"
+      ],
+      "last_updated": ""
+    },
+    "BloopAI/vibe-kanban": {
+      "name": "BloopAI/vibe-kanban",
+      "url": "https://github.com/BloopAI/vibe-kanban",
+      "description": "Get 10X more out of Claude Code, Codex or any coding agent",
+      "stars": 9200,
+      "language": "",
+      "topics": [
+        "agent",
+        "management",
+        "kanban",
+        "task-manager",
+        "ai-agents"
+      ],
+      "last_updated": ""
+    },
+    "DGoettlich/history-llms": {
+      "name": "DGoettlich/history-llms",
+      "url": "https://github.com/DGoettlich/history-llms",
+      "description": "Information hub for our project training the largest possible historical LLMs.",
+      "stars": 1300,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "DRYTRIX/TimeTracker": {
+      "name": "DRYTRIX/TimeTracker",
+      "url": "https://github.com/DRYTRIX/TimeTracker",
+      "description": "Track time. Manage projects. Generate invoices. All in one place.",
+      "stars": 512,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Dennis960/BackApp": {
+      "name": "Dennis960/BackApp",
+      "url": "https://github.com/Dennis960/BackApp",
+      "description": "UI for Backup automation over SSH, replacing custom shell scripts and cron configurations, as a binary < 50 MB",
+      "stars": 159,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Dispatcharr/Dispatcharr": {
+      "name": "Dispatcharr/Dispatcharr",
+      "url": "https://github.com/Dispatcharr/Dispatcharr",
+      "description": "",
+      "stars": 2100,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Doriandarko/gemini-writer": {
+      "name": "Doriandarko/gemini-writer",
+      "url": "https://github.com/Doriandarko/gemini-writer",
+      "description": "AI writing agent powered by gemini 3 flash - autonomously creates novels and stories with deep reasoning",
+      "stars": 220,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Finsys/dockhand": {
+      "name": "Finsys/dockhand",
+      "url": "https://github.com/Finsys/dockhand",
+      "description": "Dockhand - Docker management you will like.",
+      "stars": 172,
+      "language": "",
+      "topics": [
+        "docker",
+        "dockerfile",
+        "docker-compose",
+        "dockerr-management"
+      ],
+      "last_updated": ""
+    },
+    "GH05TCREW/ghostcrew": {
+      "name": "GH05TCREW/ghostcrew",
+      "url": "https://github.com/GH05TCREW/ghostcrew",
+      "description": "PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows.",
+      "stars": 819,
+      "language": "",
+      "topics": [
+        "ai",
+        "knowledge-graph",
+        "penetration-testing",
+        "blackbox-testing",
+        "ctf-tools",
+        "security-automation",
+        "ai-agents",
+        "red-teaming",
+        "pentesting-tools",
+        "ai-assistant"
+      ],
+      "last_updated": ""
+    },
+    "Gentleman-Programming/gentleman-guardian-angel": {
+      "name": "Gentleman-Programming/gentleman-guardian-angel",
+      "url": "https://github.com/Gentleman-Programming/gentleman-guardian-angel",
+      "description": "\ud83d\ude07 Gentleman Guardian Angel (gga) - Provider-agnostic code review using AI. Use Claude, Gemini, Codex, Ollama to enforce your coding standards.",
+      "stars": 434,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "HKUDS/AnyTool": {
+      "name": "HKUDS/AnyTool",
+      "url": "https://github.com/HKUDS/AnyTool",
+      "description": "\"AnyTool: Universal Tool-Use Layer for AI Agents\"",
+      "stars": 447,
+      "language": "",
+      "topics": [
+        "mcp",
+        "ai-agents",
+        "tool-use",
+        "tool-orchestration"
+      ],
+      "last_updated": ""
+    },
+    "HKUDS/DeepTutor": {
+      "name": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "\"DeepTutor: AI-Powered Personalized Learning Assistant\"",
+      "stars": 695,
+      "language": "",
+      "topics": [
+        "knowledge-graph",
+        "interactive-learning",
+        "multi-agent-systems",
+        "ai-agents",
+        "rag",
+        "ai-assistant",
+        "large-language-models",
+        "ai-tutor",
+        "idea-generation",
+        "deepresearch"
+      ],
+      "last_updated": ""
+    },
+    "Hoantrbl/SeeTrek": {
+      "name": "Hoantrbl/SeeTrek",
+      "url": "https://github.com/Hoantrbl/SeeTrek",
+      "description": "See&Trek: Training-Free Spatial Prompting for Multimodal Large Language Model",
+      "stars": 110,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "IIIIQIIII/DramaBench": {
+      "name": "IIIIQIIII/DramaBench",
+      "url": "https://github.com/IIIIQIIII/DramaBench",
+      "description": "A six-dimensional evaluation framework for drama script continuation with interactive leaderboard and case studies",
+      "stars": 79,
+      "language": "",
+      "topics": [
+        "nlp",
+        "benchmark",
+        "leaderboard",
+        "drama"
+      ],
+      "last_updated": ""
+    },
+    "Imetomi/retro-futuristic-ui-design": {
+      "name": "Imetomi/retro-futuristic-ui-design",
+      "url": "https://github.com/Imetomi/retro-futuristic-ui-design",
+      "description": "Creating web-based retro effects is quite hard, use this for inspiration",
+      "stars": 82,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "InsForge/InsForge": {
+      "name": "InsForge/InsForge",
+      "url": "https://github.com/InsForge/InsForge",
+      "description": "InsForge is the backend built for AI-assisted development. Connect InsForge with any agent. Add authentication, database, storage, functions, and AI integrations to your app in seconds.",
+      "stars": 1000,
+      "language": "",
+      "topics": [
+        "oauth2",
+        "ai",
+        "postgresql",
+        "coding",
+        "hacktoberfest",
+        "ai-agents",
+        "hacktoberfest2025"
+      ],
+      "last_updated": ""
+    },
+    "Kevin-thu/StoryMem": {
+      "name": "Kevin-thu/StoryMem",
+      "url": "https://github.com/Kevin-thu/StoryMem",
+      "description": "Official code for StoryMem: Multi-shot Long Video Storytelling with Memory",
+      "stars": 449,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Klavis-AI/klavis": {
+      "name": "Klavis-AI/klavis",
+      "url": "https://github.com/Klavis-AI/klavis",
+      "description": "Klavis AI (YC X25): MCP integration platforms that let AI agents use tools reliably at any scale",
+      "stars": 5600,
+      "language": "",
+      "topics": [
+        "api",
+        "open-source",
+        "oauth2",
+        "ai",
+        "integration",
+        "discord",
+        "mcp",
+        "developer-tools",
+        "agents",
+        "ai-agents"
+      ],
+      "last_updated": ""
+    },
+    "Kruszoneq/macUSB": {
+      "name": "Kruszoneq/macUSB",
+      "url": "https://github.com/Kruszoneq/macUSB",
+      "description": "The easiest way to create legacy macOS bootable drives on modern Macs. Revive old Intel Macs using your Apple Silicon machine - no Terminal knowledge required.",
+      "stars": 414,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "LemonHX/Xmas.JS": {
+      "name": "LemonHX/Xmas.JS",
+      "url": "https://github.com/LemonHX/Xmas.JS",
+      "description": "Xmas.JS is a lightweight, high-performance JavaScript/TypeScript runtime",
+      "stars": 240,
+      "language": "",
+      "topics": [
+        "javascript",
+        "rust",
+        "typescript",
+        "serverless",
+        "jsx",
+        "transpiler",
+        "xmas",
+        "javascript-runtime",
+        "quickjs-ng"
+      ],
+      "last_updated": ""
+    },
+    "LogicLabs-OU/OpenArchiver": {
+      "name": "LogicLabs-OU/OpenArchiver",
+      "url": "https://github.com/LogicLabs-OU/OpenArchiver",
+      "description": "An open-source platform for legally compliant email archiving.",
+      "stars": 1500,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Lulzx/tinypdf": {
+      "name": "Lulzx/tinypdf",
+      "url": "https://github.com/Lulzx/tinypdf",
+      "description": "Minimal PDF creation library. <400 LOC, zero dependencies, makes real PDFs.",
+      "stars": 1200,
+      "language": "",
+      "topics": [
+        "pdf",
+        "pdf-generation",
+        "invoice-generator"
+      ],
+      "last_updated": ""
+    },
+    "MemMachine/MemMachine": {
+      "name": "MemMachine/MemMachine",
+      "url": "https://github.com/MemMachine/MemMachine",
+      "description": "Universal memory layer for AI Agents. It provides scalable, extensible, and interoperable memory storage and retrieval to streamline AI agent state management for next-generation autonomous systems.",
+      "stars": 3400,
+      "language": "",
+      "topics": [
+        "python",
+        "agent",
+        "ai",
+        "memory",
+        "personalization",
+        "knowledge-graph",
+        "persistent-memory",
+        "chatbots",
+        "memory-management",
+        "agents"
+      ],
+      "last_updated": ""
+    },
+    "MervinPraison/PraisonAI": {
+      "name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "PraisonAI is a production-ready Multi AI Agents framework, designed to create AI Agents to automate and solve problems ranging from simple tasks to complex challenges. It provides a low-code solution to streamline the building and management of multi-agent LLM systems, emphasising simplicity, customisation, and effective human-agent collaboration.",
+      "stars": 5500,
+      "language": "",
+      "topics": [
+        "framework",
+        "ai",
+        "multi-agent",
+        "agents",
+        "multi-agent-systems",
+        "ai-agents",
+        "multi-agent-system",
+        "multi-agents",
+        "ai-agents-framework",
+        "aiagent"
+      ],
+      "last_updated": ""
+    },
+    "MightyMoud/sidekick": {
+      "name": "MightyMoud/sidekick",
+      "url": "https://github.com/MightyMoud/sidekick",
+      "description": "Bare metal to production ready in mins; your own fly server on your VPS.",
+      "stars": 7200,
+      "language": "",
+      "topics": [
+        "heroku",
+        "deployment",
+        "self-hosted",
+        "vps-admin",
+        "self-hosting",
+        "self-host",
+        "vps-setup",
+        "selfhosting",
+        "vps-ubuntu",
+        "vps-server"
+      ],
+      "last_updated": ""
+    },
+    "MineDojo/NitroGen": {
+      "name": "MineDojo/NitroGen",
+      "url": "https://github.com/MineDojo/NitroGen",
+      "description": "A Foundation Model for Generalist Gaming Agents",
+      "stars": 1200,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "MoldyTaint/Cinephage": {
+      "name": "MoldyTaint/Cinephage",
+      "url": "https://github.com/MoldyTaint/Cinephage",
+      "description": "The AIO solution to your self hosted media gathering needs",
+      "stars": 459,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "NotAnyoneMe/ProxyChecker": {
+      "name": "NotAnyoneMe/ProxyChecker",
+      "url": "https://github.com/NotAnyoneMe/ProxyChecker",
+      "description": "HTTP, SOCKS4, SOCKS5 proxies checker with gui style",
+      "stars": 170,
+      "language": "",
+      "topics": [
+        "python",
+        "http",
+        "ai",
+        "proxy",
+        "proxies",
+        "tkinter",
+        "proxy-checker",
+        "proxyless"
+      ],
+      "last_updated": ""
+    },
+    "Notifuse/notifuse": {
+      "name": "Notifuse/notifuse",
+      "url": "https://github.com/Notifuse/notifuse",
+      "description": "Notifuse is an open-source & modern emailing platform",
+      "stars": 1600,
+      "language": "",
+      "topics": [
+        "api",
+        "email",
+        "self-hosted",
+        "newsletter",
+        "transactional",
+        "mailing-list"
+      ],
+      "last_updated": ""
+    },
+    "Noumena-Network/nmoe": {
+      "name": "Noumena-Network/nmoe",
+      "url": "https://github.com/Noumena-Network/nmoe",
+      "description": "MoE training for Me and You and maybe other people",
+      "stars": 308,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "OskarGroth/MaterialView": {
+      "name": "OskarGroth/MaterialView",
+      "url": "https://github.com/OskarGroth/MaterialView",
+      "description": "A customizable macOS material blur view that goes beyondNSVisualEffectView.",
+      "stars": 284,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "PanSalut/Koffan": {
+      "name": "PanSalut/Koffan",
+      "url": "https://github.com/PanSalut/Koffan",
+      "description": "Free selfhosted groceries list for families and shared households",
+      "stars": 199,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "PatchMon/PatchMon": {
+      "name": "PatchMon/PatchMon",
+      "url": "https://github.com/PatchMon/PatchMon",
+      "description": "Linux Patch Monitoring Automation Platform",
+      "stars": 1700,
+      "language": "",
+      "topics": [
+        "linux",
+        "docker",
+        "node",
+        "debian",
+        "apt",
+        "ubuntu",
+        "centos",
+        "redhat",
+        "updates",
+        "yum"
+      ],
+      "last_updated": ""
+    },
+    "Pinperepette/MacPersistenceChecker": {
+      "name": "Pinperepette/MacPersistenceChecker",
+      "url": "https://github.com/Pinperepette/MacPersistenceChecker",
+      "description": "macOS persistence mechanism scanner with code signature verification and timeline tracking.",
+      "stars": 177,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "QwenLM/Qwen-Image-Layered": {
+      "name": "QwenLM/Qwen-Image-Layered",
+      "url": "https://github.com/QwenLM/Qwen-Image-Layered",
+      "description": "Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "stars": 1200,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "RackulaLives/Rackula": {
+      "name": "RackulaLives/Rackula",
+      "url": "https://github.com/RackulaLives/Rackula",
+      "description": "Drag and drop rack visualizer",
+      "stars": 256,
+      "language": "",
+      "topics": [
+        "rack",
+        "drag-and-drop",
+        "svelte",
+        "homelab",
+        "self-host",
+        "server-rack"
+      ],
+      "last_updated": ""
+    },
+    "RanvirRox/EkaKey-autocorrect-globally": {
+      "name": "RanvirRox/EkaKey-autocorrect-globally",
+      "url": "https://github.com/RanvirRox/EkaKey-autocorrect-globally",
+      "description": "A autoCorrect for Windows PC that works Globally and System-wide with UI",
+      "stars": 67,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "RuiningLi/particulate": {
+      "name": "RuiningLi/particulate",
+      "url": "https://github.com/RuiningLi/particulate",
+      "description": "Official Implementation of Particulate: Feed-Forward 3D Object Articulation",
+      "stars": 85,
+      "language": "",
+      "topics": [
+        "3d-generation",
+        "articulated-objects",
+        "generative-simulation"
+      ],
+      "last_updated": ""
+    },
+    "SOORAJTS2001/gazetteer": {
+      "name": "SOORAJTS2001/gazetteer",
+      "url": "https://github.com/SOORAJTS2001/gazetteer",
+      "description": "A fast offline, boundary aware reverse geocoding library in python",
+      "stars": 105,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Sharp-ML/SHARP-ML": {
+      "name": "Sharp-ML/SHARP-ML",
+      "url": "https://github.com/Sharp-ML/SHARP-ML",
+      "description": "A web application that converts any image into an interactive 3D scene using Apple's SHARP model for Gaussian splatting.https://sharp-ml.vercel.app/",
+      "stars": 85,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "SimplePhotoGallery/core": {
+      "name": "SimplePhotoGallery/core",
+      "url": "https://github.com/SimplePhotoGallery/core",
+      "description": "Create beautiful photo galleries from collections in 1 minute",
+      "stars": 71,
+      "language": "",
+      "topics": [
+        "gallery",
+        "photography",
+        "photo",
+        "self-host"
+      ],
+      "last_updated": ""
+    },
+    "Smaug6739/Alexandrie": {
+      "name": "Smaug6739/Alexandrie",
+      "url": "https://github.com/Smaug6739/Alexandrie",
+      "description": "Alexandrie is a fast, modern, and open-source web application for Markdown note taking, designed for students, creators, and knowledge workers seeking a productive and flexible tool. Build structured notes using an extended Markdown syntax, organize them with workspaces and categories, and work seamlessly both online and offline.",
+      "stars": 978,
+      "language": "",
+      "topics": [
+        "go",
+        "editor",
+        "markdown",
+        "golang",
+        "productivity",
+        "vue",
+        "organization",
+        "notes",
+        "nuxt",
+        "self-hosted"
+      ],
+      "last_updated": ""
+    },
+    "Stallion77RepoOfficial/MetalGoose": {
+      "name": "Stallion77RepoOfficial/MetalGoose",
+      "url": "https://github.com/Stallion77RepoOfficial/MetalGoose",
+      "description": "GPU-accelerated upscaling and frame generation for macOS",
+      "stars": 100,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Sync-in/server": {
+      "name": "Sync-in/server",
+      "url": "https://github.com/Sync-in/server",
+      "description": "Sync-in server \u00b7 Secure, open-source platform for file storage, sharing, collaboration, and syncing.",
+      "stars": 495,
+      "language": "",
+      "topics": [
+        "nodejs",
+        "files",
+        "privacy",
+        "synchronization",
+        "typescript",
+        "server",
+        "self-hosted",
+        "documents",
+        "storage-platform",
+        "collaboration-platform"
+      ],
+      "last_updated": ""
+    },
+    "TPGLLC-US/create-real-simple-roadmap": {
+      "name": "TPGLLC-US/create-real-simple-roadmap",
+      "url": "https://github.com/TPGLLC-US/create-real-simple-roadmap",
+      "description": "Add a visual feature roadmap to any project. Think Storybook, but for planning instead of components.",
+      "stars": 19,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Taskosaur/Taskosaur": {
+      "name": "Taskosaur/Taskosaur",
+      "url": "https://github.com/Taskosaur/Taskosaur",
+      "description": "Open Source Project Management with Conversational AI Task Execution. Built for teams who want conversational workflow management alongside traditional PM features. Self-hostable with modular architecture.",
+      "stars": 321,
+      "language": "",
+      "topics": [
+        "nodejs",
+        "productivity",
+        "typescript",
+        "nextjs",
+        "self-hosted",
+        "project-management",
+        "sprint-planning",
+        "kanban-board",
+        "workflow-automation",
+        "business-tools"
+      ],
+      "last_updated": ""
+    },
+    "Tiendil/feeds.fun": {
+      "name": "Tiendil/feeds.fun",
+      "url": "https://github.com/Tiendil/feeds.fun",
+      "description": "News reader with tags, scoring, and AI",
+      "stars": 326,
+      "language": "",
+      "topics": [
+        "rss",
+        "news",
+        "tags",
+        "rss-reader",
+        "tagging",
+        "news-aggregator",
+        "feed-reader",
+        "self-hosted",
+        "feed",
+        "rss-aggregator"
+      ],
+      "last_updated": ""
+    },
+    "Vanyoo/realtime-subtitle": {
+      "name": "Vanyoo/realtime-subtitle",
+      "url": "https://github.com/Vanyoo/realtime-subtitle",
+      "description": "Real time translated subtitle powered by whisper for macOS",
+      "stars": 125,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "Volmarg/personal-management-system": {
+      "name": "Volmarg/personal-management-system",
+      "url": "https://github.com/Volmarg/personal-management-system",
+      "description": "Your web application for managing personal data. personal.management.system.inbox@gmail.com",
+      "stars": 3700,
+      "language": "",
+      "topics": [
+        "javascript",
+        "html",
+        "personal-site",
+        "productivity",
+        "php",
+        "cms",
+        "awesome",
+        "privacy",
+        "symfony",
+        "mit"
+      ],
+      "last_updated": ""
+    },
+    "Yuri-NagaSaki/CattoPic": {
+      "name": "Yuri-NagaSaki/CattoPic",
+      "url": "https://github.com/Yuri-NagaSaki/CattoPic",
+      "description": "ImageFlow Serverless Version",
+      "stars": 267,
+      "language": "",
+      "topics": [
+        "image",
+        "image-processing",
+        "imageflow",
+        "cloudflare-workers",
+        "vercel"
+      ],
+      "last_updated": ""
+    },
+    "YusufCeng1z/svelte-bash": {
+      "name": "YusufCeng1z/svelte-bash",
+      "url": "https://github.com/YusufCeng1z/svelte-bash",
+      "description": "A fully typed, lightweight, and customizable terminal emulator component for Svelte 5. Features a virtual file system, custom commands, themes, and autoplay mode for demos. \ud83d\ude80",
+      "stars": 43,
+      "language": "",
+      "topics": [
+        "shell",
+        "bash",
+        "cli",
+        "console",
+        "typescript",
+        "terminal",
+        "frontend",
+        "command-line",
+        "svelte",
+        "terminal-emulator"
+      ],
+      "last_updated": ""
+    },
+    "Zephyr3311/Tauri-Deduper": {
+      "name": "Zephyr3311/Tauri-Deduper",
+      "url": "https://github.com/Zephyr3311/Tauri-Deduper",
+      "description": "Cross-platform deduplication app that simplifies removing redundant files, offering better defaults and integration than traditional GUIs.",
+      "stars": 2,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "ZonD80/familycall": {
+      "name": "ZonD80/familycall",
+      "url": "https://github.com/ZonD80/familycall",
+      "description": "Self-hosted \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0434\u043b\u044f \u0432\u0438\u0434\u0435\u043e \u0438 \u0430\u0443\u0434\u0438\u043e\u0437\u0432\u043e\u043d\u043a\u043e\u0432 \u0434\u043b\u044f \u0441\u0432\u043e\u0435\u0439 \u0441\u0435\u043c\u044c\u0438 \u0432 \u0432\u0438\u0434\u0435 \u043e\u0434\u043d\u043e\u0433\u043e \u0431\u0438\u043d\u0430\u0440\u043d\u0438\u043a\u0430",
+      "stars": 174,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "abhishekkrthakur/NyRAG": {
+      "name": "abhishekkrthakur/NyRAG",
+      "url": "https://github.com/abhishekkrthakur/NyRAG",
+      "description": "advanced, scalable, no-code RAG",
+      "stars": 254,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "abusoww/tuxmate": {
+      "name": "abusoww/tuxmate",
+      "url": "https://github.com/abusoww/tuxmate",
+      "description": "THE MISSING BULK APP INSTALLER FOR LINUX",
+      "stars": 841,
+      "language": "",
+      "topics": [
+        "linux",
+        "web",
+        "tool"
+      ],
+      "last_updated": ""
+    },
+    "adomi-io/listing-lab": {
+      "name": "adomi-io/listing-lab",
+      "url": "https://github.com/adomi-io/listing-lab",
+      "description": "A simple workspace for keeping track of homes you\u2019re considering. Save listings, add notes, and share them with others. Listing Lab stays on top of changes, like price cuts and updates, so you always have an accurate view of the properties you're interested in.",
+      "stars": 102,
+      "language": "",
+      "topics": [
+        "docker",
+        "self-hosted",
+        "odoo",
+        "realestate"
+      ],
+      "last_updated": ""
+    },
+    "adubovskoy/dimandocs": {
+      "name": "adubovskoy/dimandocs",
+      "url": "https://github.com/adubovskoy/dimandocs",
+      "description": "DimanDocs public repo",
+      "stars": 18,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "agno-agi/agno": {
+      "name": "agno-agi/agno",
+      "url": "https://github.com/agno-agi/agno",
+      "description": "The Multi-Agent Framework, Runtime, and Control Plane. Build AI products that run in your cloud.",
+      "stars": 36500,
+      "language": "",
+      "topics": [
+        "python",
+        "ai",
+        "developer-tools",
+        "agents",
+        "ai-agents"
+      ],
+      "last_updated": ""
+    },
+    "ahmetb/Iris": {
+      "name": "ahmetb/Iris",
+      "url": "https://github.com/ahmetb/Iris",
+      "description": "Webcam mirror window for macOS",
+      "stars": 37,
+      "language": "",
+      "topics": [
+        "macos",
+        "webcam",
+        "pearl",
+        "webcam-viewer",
+        "hand-mirror"
+      ],
+      "last_updated": ""
+    },
+    "alexcding/gemini-desktop-mac": {
+      "name": "alexcding/gemini-desktop-mac",
+      "url": "https://github.com/alexcding/gemini-desktop-mac",
+      "description": "Anunofficial macOS desktop wrapperfor Google Gemini, built as a lightweight desktop app that loads the official Gemini website.",
+      "stars": 80,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "alorak/csvx": {
+      "name": "alorak/csvx",
+      "url": "https://github.com/alorak/csvx",
+      "description": "A web-based spreadsheet editor that supports the CSVx format - an enhanced CSV format with rich formatting capabilities.",
+      "stars": 16,
+      "language": "",
+      "topics": [
+        "data",
+        "csv"
+      ],
+      "last_updated": ""
+    },
+    "amilich/isometric-city": {
+      "name": "amilich/isometric-city",
+      "url": "https://github.com/amilich/isometric-city",
+      "description": "IsoCity: City building simulation game.",
+      "stars": 1300,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "amirrezasalimi/comfyEz": {
+      "name": "amirrezasalimi/comfyEz",
+      "url": "https://github.com/amirrezasalimi/comfyEz",
+      "description": "feature-rich web interface designed to interact with a local ComfyUI",
+      "stars": 71,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "andrewmd5/dawn": {
+      "name": "andrewmd5/dawn",
+      "url": "https://github.com/andrewmd5/dawn",
+      "description": "A distraction-free writing environment; draft anything, write now.",
+      "stars": 307,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "andrii-kryvoviaz/slink": {
+      "name": "andrii-kryvoviaz/slink",
+      "url": "https://github.com/andrii-kryvoviaz/slink",
+      "description": "Self-hosted image sharing service",
+      "stars": 1300,
+      "language": "",
+      "topics": [
+        "gallery",
+        "images",
+        "hosting",
+        "self-hosted",
+        "share-image"
+      ],
+      "last_updated": ""
+    },
+    "antonmedv/textarea": {
+      "name": "antonmedv/textarea",
+      "url": "https://github.com/antonmedv/textarea",
+      "description": "A minimalist text editor that lives in URL",
+      "stars": 1200,
+      "language": "",
+      "topics": [
+        "notes",
+        "text-editor",
+        "minimalistic"
+      ],
+      "last_updated": ""
+    },
+    "apple/ml-sharp": {
+      "name": "apple/ml-sharp",
+      "url": "https://github.com/apple/ml-sharp",
+      "description": "Sharp Monocular View Synthesis in Less Than a Second",
+      "stars": 6200,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "aree6/HevyAnalytics": {
+      "name": "aree6/HevyAnalytics",
+      "url": "https://github.com/aree6/HevyAnalytics",
+      "description": "Convert your workout logs from Hevy, Strong, Lyfta, etc., into actionable insights with interactive muscle heatmaps, calendar filtering, shareable progress cards, plateau detection, detailed exercise and muscle analysis for FREE!",
+      "stars": 56,
+      "language": "",
+      "topics": [
+        "logs",
+        "fitness",
+        "data-visualization",
+        "workout",
+        "strong",
+        "workout-tracker",
+        "workout-app",
+        "lyfta",
+        "workoutlogging",
+        "hevy"
+      ],
+      "last_updated": ""
+    },
+    "automazeio/ccpm": {
+      "name": "automazeio/ccpm",
+      "url": "https://github.com/automazeio/ccpm",
+      "description": "Project management system for Claude Code using GitHub Issues and Git worktrees for parallel agent execution.",
+      "stars": 5800,
+      "language": "",
+      "topics": [
+        "project-management",
+        "ai-agents",
+        "claude",
+        "ai-coding",
+        "vibe-coding",
+        "claude-code"
+      ],
+      "last_updated": ""
+    },
+    "bellard/mquickjs": {
+      "name": "bellard/mquickjs",
+      "url": "https://github.com/bellard/mquickjs",
+      "description": "Public repository of the Micro QuickJS Javascript Engine",
+      "stars": 4800,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "bert-mccutchen/oak": {
+      "name": "bert-mccutchen/oak",
+      "url": "https://github.com/bert-mccutchen/oak",
+      "description": "A simple homepage for self-hosters.",
+      "stars": 38,
+      "language": "",
+      "topics": [
+        "homepage",
+        "self-hosted",
+        "startpage",
+        "theming",
+        "wisdom"
+      ],
+      "last_updated": ""
+    },
+    "blas0/Severance": {
+      "name": "blas0/Severance",
+      "url": "https://github.com/blas0/Severance",
+      "description": "Simple, organic, lightweight yet purposeful memory system for Claude Code.",
+      "stars": 38,
+      "language": "",
+      "topics": [
+        "markdown",
+        "productivity",
+        "hooks",
+        "memory",
+        "persistence",
+        "developer-tools",
+        "claude",
+        "ai-coding",
+        "claude-code"
+      ],
+      "last_updated": ""
+    },
+    "bolna-ai/bolna": {
+      "name": "bolna-ai/bolna",
+      "url": "https://github.com/bolna-ai/bolna",
+      "description": "Conversational voice AI agents",
+      "stars": 542,
+      "language": "",
+      "topics": [
+        "twilio",
+        "openai",
+        "llama",
+        "plivo",
+        "agents",
+        "whisper",
+        "voice-assistant",
+        "ai-agents",
+        "conversational-ai",
+        "deepgram"
+      ],
+      "last_updated": ""
+    },
+    "bubblelabai/BubbleLab": {
+      "name": "bubblelabai/BubbleLab",
+      "url": "https://github.com/bubblelabai/BubbleLab",
+      "description": "Open source workflow automation platform built for developers - full observability and code exportability!",
+      "stars": 947,
+      "language": "",
+      "topics": [
+        "cli",
+        "open-source",
+        "workflow",
+        "integrations",
+        "development",
+        "ai",
+        "code",
+        "apis",
+        "workflow-automation",
+        "ai-agents"
+      ],
+      "last_updated": ""
+    },
+    "buildermethods/design-os": {
+      "name": "buildermethods/design-os",
+      "url": "https://github.com/buildermethods/design-os",
+      "description": "The missing design process between your product idea and your codebase.",
+      "stars": 331,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "cesarferreira/needle": {
+      "name": "cesarferreira/needle",
+      "url": "https://github.com/cesarferreira/needle",
+      "description": "TUI that highlights the GitHub PRs that need you",
+      "stars": 99,
+      "language": "",
+      "topics": [
+        "rust",
+        "pr",
+        "pull-requests",
+        "prs"
+      ],
+      "last_updated": ""
+    },
+    "clemcer/loggifly": {
+      "name": "clemcer/loggifly",
+      "url": "https://github.com/clemcer/loggifly",
+      "description": "Get Alerts from your Docker Container Logs",
+      "stars": 1600,
+      "language": "",
+      "topics": [
+        "notifications",
+        "docker",
+        "monitoring",
+        "logging",
+        "logs",
+        "docker-logs",
+        "ntfy",
+        "server-events",
+        "apprise"
+      ],
+      "last_updated": ""
+    },
+    "code-yeongyu/oh-my-opencode": {
+      "name": "code-yeongyu/oh-my-opencode",
+      "url": "https://github.com/code-yeongyu/oh-my-opencode",
+      "description": "#1 OpenCode Plugin- Battery included. ASYNC SUBAGENTS (YES LIKE CLAUDE CODE) \u00b7 Curated agents with proper models \u00b7 Crafted tools like LSP/AST included \u00b7 Curated MCPs \u00b7 Claude Code Compatible Layer \u2014 Steroids for your OpenCode. The Best LLM Agent Experience is Here.",
+      "stars": 4200,
+      "language": "",
+      "topics": [
+        "typescript",
+        "ai",
+        "amp",
+        "opencode",
+        "ide",
+        "tui",
+        "orchestration",
+        "gemini",
+        "openai",
+        "cursor"
+      ],
+      "last_updated": ""
+    },
+    "connorgallopo/Tracearr": {
+      "name": "connorgallopo/Tracearr",
+      "url": "https://github.com/connorgallopo/Tracearr",
+      "description": "Tracearr is a streaming access manager for Plex, Jellyfin and Emby servers. It answers the question every server owner eventually asks: \"Who's actually using my server, and are they sharing their login?\"",
+      "stars": 700,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "coollabsio/coolpack": {
+      "name": "coollabsio/coolpack",
+      "url": "https://github.com/coollabsio/coolpack",
+      "description": "General purpose build pack that analyzes and containerize your applications with zero-config.",
+      "stars": 131,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "danieldev23/trafexia": {
+      "name": "danieldev23/trafexia",
+      "url": "https://github.com/danieldev23/trafexia",
+      "description": "Trafexia - Mobile Traffic Interceptor",
+      "stars": 517,
+      "language": "",
+      "topics": [
+        "traffic-analysis",
+        "interceptor"
+      ],
+      "last_updated": ""
+    },
+    "dcrebbin/cursor-unchained": {
+      "name": "dcrebbin/cursor-unchained",
+      "url": "https://github.com/dcrebbin/cursor-unchained",
+      "description": "Cursor's Tab complete for all: Reverse engineering Cursors AI Tab completion to allow for it to be used in other IDEs",
+      "stars": 149,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "deep-div/Cold-Email-Automation": {
+      "name": "deep-div/Cold-Email-Automation",
+      "url": "https://github.com/deep-div/Cold-Email-Automation",
+      "description": "A cold email automation tool which extracts job listings from a company\u2019s careers page and generates personalized outreach emails with relevant portfolio links for more targeted and effective communication.",
+      "stars": 28,
+      "language": "",
+      "topics": [
+        "docker",
+        "automation",
+        "groq",
+        "langchain",
+        "coldemailgenerator",
+        "coldemail"
+      ],
+      "last_updated": ""
+    },
+    "dhanababum/supermcp": {
+      "name": "dhanababum/supermcp",
+      "url": "https://github.com/dhanababum/supermcp",
+      "description": "\ud83d\ude80 SuperMCP - Create multiple isolated MCP servers using a single connector. Build powerful Model Context Protocol integrations for databases (PostgreSQL, MSSQL) with FastAPI backend, React dashboard, and token-based auth. Perfect for multi-tenant apps and AI assistants.",
+      "stars": 28,
+      "language": "",
+      "topics": [
+        "mcp",
+        "fastapi",
+        "mcp-server",
+        "mcp-client",
+        "fastmcp"
+      ],
+      "last_updated": ""
+    },
+    "dsebastien/obsidian-life-tracker-base-view": {
+      "name": "dsebastien/obsidian-life-tracker-base-view",
+      "url": "https://github.com/dsebastien/obsidian-life-tracker-base-view",
+      "description": "Capture and visualize the data that matters in your life",
+      "stars": 142,
+      "language": "",
+      "topics": [
+        "charts",
+        "data",
+        "chartjs",
+        "data-visualization",
+        "daily",
+        "data-analysis",
+        "journaling",
+        "obsidian",
+        "life-tracking",
+        "obsidian-plugin"
+      ],
+      "last_updated": ""
+    },
+    "elliotttate/CoverFlowFinder": {
+      "name": "elliotttate/CoverFlowFinder",
+      "url": "https://github.com/elliotttate/CoverFlowFinder",
+      "description": "A beautiful macOS file browser with classic Cover Flow view",
+      "stars": 107,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "emerysilb/immibridge": {
+      "name": "emerysilb/immibridge",
+      "url": "https://github.com/emerysilb/immibridge",
+      "description": "Desktop app for copying and syncing an apple photo library to immich.",
+      "stars": 92,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "emiliioaguirre/youtube-live-tts": {
+      "name": "emiliioaguirre/youtube-live-tts",
+      "url": "https://github.com/emiliioaguirre/youtube-live-tts",
+      "description": "Real-time TTS for YouTube live streams.",
+      "stars": 60,
+      "language": "",
+      "topics": [
+        "text-to-speech",
+        "ai",
+        "livestream",
+        "elevenlabs"
+      ],
+      "last_updated": ""
+    },
+    "enoch85/bazarr-jellyfin": {
+      "name": "enoch85/bazarr-jellyfin",
+      "url": "https://github.com/enoch85/bazarr-jellyfin",
+      "description": "Search and download subtitles directly from Jellyfin using your Bazarr instance.",
+      "stars": 86,
+      "language": "",
+      "topics": [
+        "subtitles",
+        "jellyfin",
+        "bazarr",
+        "jellyfin-plugin"
+      ],
+      "last_updated": ""
+    },
+    "enricoros/big-AGI": {
+      "name": "enricoros/big-AGI",
+      "url": "https://github.com/enricoros/big-AGI",
+      "description": "AI suite powered by state-of-the-art models and providing advanced AI/AGI functions. Includes AI personas, AGI functions, world-class Beam multi-model chats, text-to-image, voice, response streaming, code highlighting and execution, PDF import, presets for developers, much more. Deploy on-prem or in the cloud.",
+      "stars": 6800,
+      "language": "",
+      "topics": [
+        "agi",
+        "multi-model",
+        "gpt",
+        "multi-modal",
+        "ai-agents",
+        "gemini-api",
+        "ai-workspace",
+        "ai-suite",
+        "gpt-5",
+        "librechat"
+      ],
+      "last_updated": ""
+    },
+    "eqtylab/agent-console": {
+      "name": "eqtylab/agent-console",
+      "url": "https://github.com/eqtylab/agent-console",
+      "description": "Live view of Claude Code sessions and the ability to search them",
+      "stars": 56,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "f1shy-dev/distracted": {
+      "name": "f1shy-dev/distracted",
+      "url": "https://github.com/f1shy-dev/distracted",
+      "description": "blocks distracting websites! annoy you to get back on them...",
+      "stars": 167,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "facebookresearch/spider": {
+      "name": "facebookresearch/spider",
+      "url": "https://github.com/facebookresearch/spider",
+      "description": "A general physic-based retargeting framework.",
+      "stars": 269,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "farinchan/chatery_whatsapp": {
+      "name": "farinchan/chatery_whatsapp",
+      "url": "https://github.com/farinchan/chatery_whatsapp",
+      "description": "A powerful WhatsApp API backend built with Express.js and Baileys library. Supports multi-session management, real-time WebSocket events, group management, and media handling.",
+      "stars": 144,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "farouqaldori/claude-island": {
+      "name": "farouqaldori/claude-island",
+      "url": "https://github.com/farouqaldori/claude-island",
+      "description": "Claude Code notifications without the context switch. A minimal, always-present session manager for macOS.",
+      "stars": 592,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "fcoury/tsql": {
+      "name": "fcoury/tsql",
+      "url": "https://github.com/fcoury/tsql",
+      "description": "\ud83d\udc18 tsql \u2014 A modern PostgreSQL manager TUI",
+      "stars": 344,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "firecrawl/open-scouts": {
+      "name": "firecrawl/open-scouts",
+      "url": "https://github.com/firecrawl/open-scouts",
+      "description": "AI-powered web monitoring platform. Create automated scouts that search the web and send email alerts when they find what you're looking for.",
+      "stars": 1000,
+      "language": "",
+      "topics": [
+        "react",
+        "open-source",
+        "alerts",
+        "automation",
+        "typescript",
+        "nextjs",
+        "web-scraping",
+        "openai",
+        "email-notifications",
+        "resend"
+      ],
+      "last_updated": ""
+    },
+    "fosrl/pangolin": {
+      "name": "fosrl/pangolin",
+      "url": "https://github.com/fosrl/pangolin",
+      "description": "Identity-aware VPN and proxy for remote access to anything, anywhere.",
+      "stars": 17600,
+      "language": "",
+      "topics": [
+        "letsencrypt",
+        "docker",
+        "iot",
+        "proxy",
+        "self-hosted",
+        "reverse-proxy",
+        "vpn",
+        "traefik",
+        "identity-management",
+        "oidc"
+      ],
+      "last_updated": ""
+    },
+    "fscorrupt/Posterizarr": {
+      "name": "fscorrupt/Posterizarr",
+      "url": "https://github.com/fscorrupt/Posterizarr",
+      "description": "\ud83d\uddbc\ufe0f Automated poster maker for Plex/Jellyfin/Emby.",
+      "stars": 711,
+      "language": "",
+      "topics": [
+        "imagemagick",
+        "arr",
+        "posters"
+      ],
+      "last_updated": ""
+    },
+    "furkan/dockerlings": {
+      "name": "furkan/dockerlings",
+      "url": "https://github.com/furkan/dockerlings",
+      "description": "learn docker in your terminal, with bite sized exercises",
+      "stars": 809,
+      "language": "",
+      "topics": [
+        "docker",
+        "tutorial",
+        "tui"
+      ],
+      "last_updated": ""
+    },
+    "gaearon/rscexplorer": {
+      "name": "gaearon/rscexplorer",
+      "url": "https://github.com/gaearon/rscexplorer",
+      "description": "A tool for people curious about the React Server Components protocol",
+      "stars": 892,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "gemini-cli-extensions/conductor": {
+      "name": "gemini-cli-extensions/conductor",
+      "url": "https://github.com/gemini-cli-extensions/conductor",
+      "description": "Conductor is a Gemini CLI extension that allows you to specify, plan, and implement software features.",
+      "stars": 1100,
+      "language": "",
+      "topics": [
+        "google",
+        "gemini",
+        "gemini-cli",
+        "gemini-cli-extension",
+        "context-driven-development"
+      ],
+      "last_updated": ""
+    },
+    "getarcaneapp/arcane": {
+      "name": "getarcaneapp/arcane",
+      "url": "https://github.com/getarcaneapp/arcane",
+      "description": "Modern Docker Management, Designed for Everyone",
+      "stars": 3200,
+      "language": "",
+      "topics": [
+        "go",
+        "docker",
+        "typescript",
+        "docker-compose",
+        "containers",
+        "web-ui",
+        "self-hosted",
+        "container-management",
+        "compose",
+        "docker-management"
+      ],
+      "last_updated": ""
+    },
+    "glittercowboy/get-shit-done": {
+      "name": "glittercowboy/get-shit-done",
+      "url": "https://github.com/glittercowboy/get-shit-done",
+      "description": "A meta-prompting, context engineering and spec-driven development system for Claude Code by T\u00c2CHES.",
+      "stars": 211,
+      "language": "",
+      "topics": [
+        "meta-prompting",
+        "claude-code",
+        "spec-driven-development",
+        "context-engineering"
+      ],
+      "last_updated": ""
+    },
+    "gommzystudio/device-activity-tracker": {
+      "name": "gommzystudio/device-activity-tracker",
+      "url": "https://github.com/gommzystudio/device-activity-tracker",
+      "description": "A phone number can reveal whether a device is active, in standby or offline (and more). This PoC demonstrates how delivery receipts + RTT timing leak sensitive device-activity patterns. (WhatsApp / Signal)",
+      "stars": 3200,
+      "language": "",
+      "topics": [
+        "react",
+        "nodejs",
+        "tracking",
+        "privacy",
+        "typescript",
+        "exploit",
+        "phone-number",
+        "messenger",
+        "poc",
+        "whatsapp"
+      ],
+      "last_updated": ""
+    },
+    "gptguy/silentkeys": {
+      "name": "gptguy/silentkeys",
+      "url": "https://github.com/gptguy/silentkeys",
+      "description": "Real time, privacy first, low latency push to talk using Parakeet fully on device with Tauri and ORT.",
+      "stars": 46,
+      "language": "",
+      "topics": [
+        "rust",
+        "ort",
+        "tauri",
+        "onnx",
+        "parakeet",
+        "leptos"
+      ],
+      "last_updated": ""
+    },
+    "gustavosett/Windows-11-Clipboard-History-For-Linux": {
+      "name": "gustavosett/Windows-11-Clipboard-History-For-Linux",
+      "url": "https://github.com/gustavosett/Windows-11-Clipboard-History-For-Linux",
+      "description": "A beautiful, Windows 11-style Clipboard History Manager for Linux \ud83d\udc85",
+      "stars": 153,
+      "language": "",
+      "topics": [
+        "linux",
+        "rust",
+        "clipboard",
+        "debian",
+        "ubuntu",
+        "arch",
+        "fedora",
+        "x11",
+        "wayland",
+        "mint"
+      ],
+      "last_updated": ""
+    },
+    "hanebox/ekphos": {
+      "name": "hanebox/ekphos",
+      "url": "https://github.com/hanebox/ekphos",
+      "description": "A lightweight, fast, terminal-based markdown research tool inspired by Obsidian",
+      "stars": 382,
+      "language": "",
+      "topics": [
+        "productivity",
+        "tui"
+      ],
+      "last_updated": ""
+    },
+    "henrygd/beszel": {
+      "name": "henrygd/beszel",
+      "url": "https://github.com/henrygd/beszel",
+      "description": "Lightweight server monitoring hub with historical data, docker stats, and alerts.",
+      "stars": 18200,
+      "language": "",
+      "topics": [
+        "monitoring",
+        "self-hosted",
+        "homelab"
+      ],
+      "last_updated": ""
+    },
+    "hooosberg/WitNote": {
+      "name": "hooosberg/WitNote",
+      "url": "https://github.com/hooosberg/WitNote",
+      "description": "WitNote is a local-first AI writing companion for macOS and Windows.",
+      "stars": 299,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "ikwerre-dev/EmojiDB": {
+      "name": "ikwerre-dev/EmojiDB",
+      "url": "https://github.com/ikwerre-dev/EmojiDB",
+      "description": "Database, but encrypted using emojis",
+      "stars": 85,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "illarion/lockenv": {
+      "name": "illarion/lockenv",
+      "url": "https://github.com/illarion/lockenv",
+      "description": "Simple, password-based encrypted vault for .env and infrastructure secrets. Like git-crypt or sops, but dramatically simpler. Ideal for small teams and IaC workflows",
+      "stars": 262,
+      "language": "",
+      "topics": [
+        "git",
+        "cli",
+        "devops",
+        "encryption",
+        "secrets",
+        "ci-cd",
+        "env",
+        "sops-alternative",
+        "git-crypt-alternative"
+      ],
+      "last_updated": ""
+    },
+    "investbrainapp/investbrain": {
+      "name": "investbrainapp/investbrain",
+      "url": "https://github.com/investbrainapp/investbrain",
+      "description": "Smart LLM-enabled investment tracker that consolidates and monitors market performance across your different brokerages",
+      "stars": 672,
+      "language": "",
+      "topics": [
+        "portfolio",
+        "stocks",
+        "self-host"
+      ],
+      "last_updated": ""
+    },
+    "ironcalc/IronCalc": {
+      "name": "ironcalc/IronCalc",
+      "url": "https://github.com/ironcalc/IronCalc",
+      "description": "Main engine of the IronCalc ecosystem",
+      "stars": 3500,
+      "language": "",
+      "topics": [
+        "react",
+        "rust",
+        "spreadsheet",
+        "self-hosted"
+      ],
+      "last_updated": ""
+    },
+    "jeffvli/feishin": {
+      "name": "jeffvli/feishin",
+      "url": "https://github.com/jeffvli/feishin",
+      "description": "A modern self-hosted music player.",
+      "stars": 6000,
+      "language": "",
+      "topics": [
+        "music-player",
+        "self-hosted",
+        "subsonic",
+        "jellyfin",
+        "navidrome"
+      ],
+      "last_updated": ""
+    },
+    "jgthms/picknplace.js": {
+      "name": "jgthms/picknplace.js",
+      "url": "https://github.com/jgthms/picknplace.js",
+      "description": "A proof of concept of a viable drag and drop alternative",
+      "stars": 372,
+      "language": "",
+      "topics": [
+        "javascript",
+        "drag-and-drop"
+      ],
+      "last_updated": ""
+    },
+    "joelhooks/pdf-brain": {
+      "name": "joelhooks/pdf-brain",
+      "url": "https://github.com/joelhooks/pdf-brain",
+      "description": "\ud83e\udde0 Local PDF knowledge base with vector search using libsql w/vectors",
+      "stars": 161,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "johnwarne/upvote-rss": {
+      "name": "johnwarne/upvote-rss",
+      "url": "https://github.com/johnwarne/upvote-rss",
+      "description": "Generate rich RSS feeds from Reddit, Hacker News, Lemmy, Mbin, and more",
+      "stars": 429,
+      "language": "",
+      "topics": [
+        "github",
+        "rss",
+        "reddit",
+        "hacker-news",
+        "voting",
+        "self-hosted",
+        "rss-generator",
+        "upvote",
+        "lobsters",
+        "mbin"
+      ],
+      "last_updated": ""
+    },
+    "journiv/journiv-app": {
+      "name": "journiv/journiv-app",
+      "url": "https://github.com/journiv/journiv-app",
+      "description": "Journiv - Self hosted private journaling app",
+      "stars": 688,
+      "language": "",
+      "topics": [
+        "mood",
+        "privacy",
+        "journal",
+        "selfhosted",
+        "self-hosted",
+        "note-taking",
+        "homelab",
+        "notes-app",
+        "privacy-tools",
+        "mood-tracker"
+      ],
+      "last_updated": ""
+    },
+    "julep-ai/julep": {
+      "name": "julep-ai/julep",
+      "url": "https://github.com/julep-ai/julep",
+      "description": "Deploy serverless AI workflows at scale. Firebase for AI agents",
+      "stars": 6600,
+      "language": "",
+      "topics": [
+        "nodejs",
+        "python",
+        "node",
+        "ai",
+        "developer-tools",
+        "node-js",
+        "agents",
+        "devfest",
+        "ai-agents",
+        "ai-platform"
+      ],
+      "last_updated": ""
+    },
+    "jvdillon/netv": {
+      "name": "jvdillon/netv",
+      "url": "https://github.com/jvdillon/netv",
+      "description": "neTV - IPTV in your Browser & Transcoding on your Server",
+      "stars": 139,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "karakeep-app/karakeep": {
+      "name": "karakeep-app/karakeep",
+      "url": "https://github.com/karakeep-app/karakeep",
+      "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
+      "stars": 22300,
+      "language": "",
+      "topics": [
+        "react-native",
+        "nextjs",
+        "bookmarks",
+        "self-hosted",
+        "read-it-later",
+        "bookmarks-manager",
+        "bookmark-manager"
+      ],
+      "last_updated": ""
+    },
+    "karpathy/hn-time-capsule": {
+      "name": "karpathy/hn-time-capsule",
+      "url": "https://github.com/karpathy/hn-time-capsule",
+      "description": "Analyzing Hacker News discussions from a decade ago in hindsight with LLMs",
+      "stars": 523,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "kebo-ai/kebo": {
+      "name": "kebo-ai/kebo",
+      "url": "https://github.com/kebo-ai/kebo",
+      "description": "A beautiful, multi-language budgeting app for iOS & Android. Track transactions, manage accounts, and take control of your finances.",
+      "stars": 37,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "kortix-ai/suna": {
+      "name": "kortix-ai/suna",
+      "url": "https://github.com/kortix-ai/suna",
+      "description": "Kortix \u2013 build, manage and train AI Agents.",
+      "stars": 18900,
+      "language": "",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "llm"
+      ],
+      "last_updated": ""
+    },
+    "kriuchkov/tock": {
+      "name": "kriuchkov/tock",
+      "url": "https://github.com/kriuchkov/tock",
+      "description": "Tock is a powerful time tracking tool for the command line.",
+      "stars": 170,
+      "language": "",
+      "topics": [
+        "cli",
+        "productivity",
+        "command-line",
+        "time-tracking",
+        "time-tracking-app"
+      ],
+      "last_updated": ""
+    },
+    "ksanjeev284/reddit-universal-scraper": {
+      "name": "ksanjeev284/reddit-universal-scraper",
+      "url": "https://github.com/ksanjeev284/reddit-universal-scraper",
+      "description": "Universal Reddit Scraper - Works on any Subreddit or User",
+      "stars": 292,
+      "language": "",
+      "topics": [
+        "open-source",
+        "scraper",
+        "awesome",
+        "reddit",
+        "tool",
+        "scraping"
+      ],
+      "last_updated": ""
+    },
+    "kstonekuan/tambourine-voice": {
+      "name": "kstonekuan/tambourine-voice",
+      "url": "https://github.com/kstonekuan/tambourine-voice",
+      "description": "Your personal voice interface into any app. Speak naturally and your words appear wherever your cursor is, with fully customizable AI voice dictation. Open source alternative to Wispr Flow.",
+      "stars": 182,
+      "language": "",
+      "topics": [
+        "python",
+        "rust",
+        "typescript",
+        "whisper",
+        "tauri",
+        "voice-ai",
+        "pipecat"
+      ],
+      "last_updated": ""
+    },
+    "kubeden/clopus-watcher": {
+      "name": "kubeden/clopus-watcher",
+      "url": "https://github.com/kubeden/clopus-watcher",
+      "description": "An autonomous 24/7 on-call engineer in the form of a Claude Code living in a cronjob.",
+      "stars": 217,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "kylehowells/swift-justhtml": {
+      "name": "kylehowells/swift-justhtml",
+      "url": "https://github.com/kylehowells/swift-justhtml",
+      "description": "Swift-JustHTML a Swift port of EmilStenstrom/justhtml by implementing 100% html5 spec compliant parsing of html documents in pure Swift",
+      "stars": 64,
+      "language": "",
+      "topics": [
+        "html",
+        "swift",
+        "parser",
+        "html5",
+        "parser-library",
+        "swift5",
+        "swift6"
+      ],
+      "last_updated": ""
+    },
+    "leerob/pixo": {
+      "name": "leerob/pixo",
+      "url": "https://github.com/leerob/pixo",
+      "description": "High-performance image compression library written in Rust.",
+      "stars": 245,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "letieu/jira.nvim": {
+      "name": "letieu/jira.nvim",
+      "url": "https://github.com/letieu/jira.nvim",
+      "description": "I got tired of opening my browser for Jira",
+      "stars": 134,
+      "language": "",
+      "topics": [
+        "jira",
+        "neovim",
+        "neovim-plugin"
+      ],
+      "last_updated": ""
+    },
+    "liveblocks/liveblocks": {
+      "name": "liveblocks/liveblocks",
+      "url": "https://github.com/liveblocks/liveblocks",
+      "description": "Liveblocks gives you the building blocks and infrastructure to enable people and AI to work together inside your app.",
+      "stars": 4300,
+      "language": "",
+      "topics": [
+        "react",
+        "real-time",
+        "toolkit",
+        "multiplayer",
+        "websockets",
+        "collaboration",
+        "crdt",
+        "comments",
+        "presence",
+        "yjs"
+      ],
+      "last_updated": ""
+    },
+    "luxury-yacht/app": {
+      "name": "luxury-yacht/app",
+      "url": "https://github.com/luxury-yacht/app",
+      "description": "Luxury Yacht - Sail the seas of Kubernetes in style!",
+      "stars": 77,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "lwj2015/lightron": {
+      "name": "lwj2015/lightron",
+      "url": "https://github.com/lwj2015/lightron",
+      "description": "A light implementation of megatron for research and study",
+      "stars": 735,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "maxdorninger/MediaManager": {
+      "name": "maxdorninger/MediaManager",
+      "url": "https://github.com/maxdorninger/MediaManager",
+      "description": "A modern selfhosted media management system for your media library",
+      "stars": 2800,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "maxgfr/csv-ai-analyzer": {
+      "name": "maxgfr/csv-ai-analyzer",
+      "url": "https://github.com/maxgfr/csv-ai-analyzer",
+      "description": "A self-hosted, browser-based AI CSV analyzer",
+      "stars": 69,
+      "language": "",
+      "topics": [
+        "privacy",
+        "browser",
+        "csv",
+        "ai",
+        "nextjs",
+        "csv-files",
+        "chatbot",
+        "data-visualization",
+        "self-hosted",
+        "openai"
+      ],
+      "last_updated": ""
+    },
+    "mayanayza/netvisor": {
+      "name": "mayanayza/netvisor",
+      "url": "https://github.com/mayanayza/netvisor",
+      "description": "Clean network diagrams. One-time setup, zero upkeep.",
+      "stars": 3300,
+      "language": "",
+      "topics": [
+        "visualization",
+        "network-diagram",
+        "documentation",
+        "networking",
+        "self-hosted",
+        "network-visualization",
+        "network-analysis",
+        "homelab",
+        "documentation-generator",
+        "network-docs"
+      ],
+      "last_updated": ""
+    },
+    "mdsaban/universal-app-opener": {
+      "name": "mdsaban/universal-app-opener",
+      "url": "https://github.com/mdsaban/universal-app-opener",
+      "description": "A zero-dependency JavaScript library that converts standard HTTP URLs (YouTube, LinkedIn) into Native Mobile Deep Links (Custom Schemes & Android Intents).",
+      "stars": 216,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "melodee-project/melodee": {
+      "name": "melodee-project/melodee",
+      "url": "https://github.com/melodee-project/melodee",
+      "description": "Industrial grade self-hosted streaming music server.",
+      "stars": 36,
+      "language": "",
+      "topics": [
+        "streamer",
+        "media-server",
+        "self-hosted",
+        "streaming-api",
+        "subsonic",
+        "music-streaming",
+        "music-server",
+        "scrobbling",
+        "homelab",
+        "supersonic"
+      ],
+      "last_updated": ""
+    },
+    "meltylabs/chorus": {
+      "name": "meltylabs/chorus",
+      "url": "https://github.com/meltylabs/chorus",
+      "description": "Chorus - AI chat app for Mac",
+      "stars": 558,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "meodai/dittoTones": {
+      "name": "meodai/dittoTones",
+      "url": "https://github.com/meodai/dittoTones",
+      "description": "Transform any color into a full palette by copying the perceptual DNA of Tailwind, Radix, and other design systems",
+      "stars": 77,
+      "language": "",
+      "topics": [
+        "color",
+        "colour",
+        "tailwind",
+        "tailwindcss",
+        "radix-ui"
+      ],
+      "last_updated": ""
+    },
+    "mmarinovic/tailwindsql": {
+      "name": "mmarinovic/tailwindsql",
+      "url": "https://github.com/mmarinovic/tailwindsql",
+      "description": "TailwindSQL lets you write SQL queries using Tailwind-style class names.",
+      "stars": 1000,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "moayuisuda/two-moons": {
+      "name": "moayuisuda/two-moons",
+      "url": "https://github.com/moayuisuda/two-moons",
+      "description": "\ud83c\udf19 Powerful and Interactive Music Learning Platform.",
+      "stars": 59,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "mosaico-labs/mosaico": {
+      "name": "mosaico-labs/mosaico",
+      "url": "https://github.com/mosaico-labs/mosaico",
+      "description": "Mosaico is the open-source data platform for Robotics and Physical AI",
+      "stars": 266,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "neomjs/neo": {
+      "name": "neomjs/neo",
+      "url": "https://github.com/neomjs/neo",
+      "description": "Neo.mjs: The first Agent Operating System for the web. A standalone, type-safe AI SDK combined with a multi-threaded, zero-build platform for building autonomous agents and desktop-class web apps.",
+      "stars": 3100,
+      "language": "",
+      "topics": [
+        "spa",
+        "data-visualization",
+        "frontend-framework",
+        "multi-window",
+        "autonomous-agents",
+        "code-execution",
+        "ai-agents",
+        "multi-threaded",
+        "web-workers",
+        "react-alternative"
+      ],
+      "last_updated": ""
+    },
+    "nguyenphutrong/quotio": {
+      "name": "nguyenphutrong/quotio",
+      "url": "https://github.com/nguyenphutrong/quotio",
+      "description": "Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qwen, and Antigravity subscriptions \u2013 with real-time quota tracking and smart auto-failover for AI coding tools like Claude Code, OpenCode, and Droid.",
+      "stars": 1400,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "nicotsx/zerobyte": {
+      "name": "nicotsx/zerobyte",
+      "url": "https://github.com/nicotsx/zerobyte",
+      "description": "Backup automation for self-hosters. Built on top of restic",
+      "stars": 4400,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "pPetrichor/WorldCanvas": {
+      "name": "pPetrichor/WorldCanvas",
+      "url": "https://github.com/pPetrichor/WorldCanvas",
+      "description": "[\ud83d\udcc4 Paper][\ud83c\udf10 Project Page][\ud83e\udd17 Model Weights]",
+      "stars": 108,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "paoloronco/Lynx": {
+      "name": "paoloronco/Lynx",
+      "url": "https://github.com/paoloronco/Lynx",
+      "description": "Lynx is an open-source, self-hosted link manager that helps you gather all your digital touchpoints in a single page, with secure authentication and a fully customizable design.",
+      "stars": 48,
+      "language": "",
+      "topics": [
+        "docker",
+        "website",
+        "selfhosted",
+        "render",
+        "railway",
+        "self-hosting",
+        "links-management",
+        "selfhosting",
+        "cloudrun",
+        "gcp-cloud-run"
+      ],
+      "last_updated": ""
+    },
+    "papra-hq/papra": {
+      "name": "papra-hq/papra",
+      "url": "https://github.com/papra-hq/papra",
+      "description": "The minimalistic document archiving platform.",
+      "stars": 3100,
+      "language": "",
+      "topics": [
+        "app",
+        "self-hosted",
+        "archive",
+        "document",
+        "documents"
+      ],
+      "last_updated": ""
+    },
+    "pierridotite/stonks-dashboard": {
+      "name": "pierridotite/stonks-dashboard",
+      "url": "https://github.com/pierridotite/stonks-dashboard",
+      "description": "A cyberpunk-style, real-time financial monitor that runs directly in the terminal. It visualizes cryptocurrency and stock market data using ASCII charts and dynamic coloring.",
+      "stars": 148,
+      "language": "",
+      "topics": [
+        "cli",
+        "finance",
+        "data",
+        "real-time",
+        "terminal",
+        "dashboard",
+        "trading",
+        "market",
+        "tui",
+        "market-data"
+      ],
+      "last_updated": ""
+    },
+    "pinchen147/PageFlow": {
+      "name": "pinchen147/PageFlow",
+      "url": "https://github.com/pinchen147/PageFlow",
+      "description": "An ultra-minimalistic, lightweight, native macOS PDF viewer",
+      "stars": 34,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "pocket-id/pocket-id": {
+      "name": "pocket-id/pocket-id",
+      "url": "https://github.com/pocket-id/pocket-id",
+      "description": "A simple and easy-to-use OIDC provider that allows users to authenticate with their passkeys to your services.",
+      "stars": 5800,
+      "language": "",
+      "topics": [
+        "self-hosted",
+        "oidc",
+        "idp",
+        "passkeys"
+      ],
+      "last_updated": ""
+    },
+    "popovicu/ultimate-linux": {
+      "name": "popovicu/ultimate-linux",
+      "url": "https://github.com/popovicu/ultimate-linux",
+      "description": "The Ultimate Linux micro distribution written in JavaScript! A very functional minimal userspace for Linux written in... pure JavaScript! Not quite, but almost. It's good, I promise!",
+      "stars": 237,
+      "language": "",
+      "topics": [
+        "javascript",
+        "c",
+        "go",
+        "linux",
+        "rust",
+        "haskell",
+        "typescript",
+        "abi"
+      ],
+      "last_updated": ""
+    },
+    "potpie-ai/potpie": {
+      "name": "potpie-ai/potpie",
+      "url": "https://github.com/potpie-ai/potpie",
+      "description": "Prompt-To-Agent : Create custom engineering agents for your codebase",
+      "stars": 5100,
+      "language": "",
+      "topics": [
+        "devtools",
+        "artificial-intelligence",
+        "knowledge-graph",
+        "developer-tools",
+        "agents",
+        "ai-agents",
+        "rag",
+        "generative-ai",
+        "ai-agents-framework"
+      ],
+      "last_updated": ""
+    },
+    "pranshuparmar/witr": {
+      "name": "pranshuparmar/witr",
+      "url": "https://github.com/pranshuparmar/witr",
+      "description": "Why is this running?",
+      "stars": 7400,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "privatenumber/poof": {
+      "name": "privatenumber/poof",
+      "url": "https://github.com/privatenumber/poof",
+      "description": "\ud83e\uddf9\ud83d\udca8 Fast, non-blocking rm -rf alternative. Deletes files instantly while cleanup runs in the background.",
+      "stars": 52,
+      "language": "",
+      "topics": [
+        "cli",
+        "fast",
+        "remove",
+        "rm",
+        "delete",
+        "rimraf"
+      ],
+      "last_updated": ""
+    },
+    "productdevbook/port-killer": {
+      "name": "productdevbook/port-killer",
+      "url": "https://github.com/productdevbook/port-killer",
+      "description": "A powerful cross-platform port management tool for developers. Monitor ports, manage Kubernetes port forwards, integrate Cloudflare Tunnels, and kill processes with one click.",
+      "stars": 2700,
+      "language": "",
+      "topics": [
+        "windows",
+        "macos",
+        "swift",
+        "kubernetes",
+        "process-manager",
+        "developer-tools",
+        "macos-app",
+        "menu-bar",
+        "swiftui",
+        "port-killer"
+      ],
+      "last_updated": ""
+    },
+    "ralliesai/tenk": {
+      "name": "ralliesai/tenk",
+      "url": "https://github.com/ralliesai/tenk",
+      "description": "Chat with SEC filings for any investment question",
+      "stars": 108,
+      "language": "",
+      "topics": [
+        "finance",
+        "ai",
+        "trading",
+        "investing",
+        "stocks",
+        "sec",
+        "rag"
+      ],
+      "last_updated": ""
+    },
+    "ratava/lumina-energy-card": {
+      "name": "ratava/lumina-energy-card",
+      "url": "https://github.com/ratava/lumina-energy-card",
+      "description": "Ultra Modern 3D Home Assistant dashboard card for monitoring electricity. It includes house usage, Battery States. EV Charging and multiple solar arrays",
+      "stars": 123,
+      "language": "",
+      "topics": [
+        "front-end",
+        "battery-level",
+        "dashboard",
+        "cards",
+        "card",
+        "dashboards",
+        "solar",
+        "battery-monitor",
+        "power-consumption",
+        "solar-energy"
+      ],
+      "last_updated": ""
+    },
+    "rcourtman/Pulse": {
+      "name": "rcourtman/Pulse",
+      "url": "https://github.com/rcourtman/Pulse",
+      "description": "Real-time monitoring for Proxmox, Docker, and Kubernetes with AI-powered insights, smart alerts, and a beautiful unified dashboard",
+      "stars": 3500,
+      "language": "",
+      "topics": [
+        "react",
+        "go",
+        "docker",
+        "kubernetes",
+        "webhooks",
+        "alerts",
+        "typescript",
+        "ai",
+        "monitoring",
+        "dashboard"
+      ],
+      "last_updated": ""
+    },
+    "reinauer/xsysinfo": {
+      "name": "reinauer/xsysinfo",
+      "url": "https://github.com/reinauer/xsysinfo",
+      "description": "Extended System Information Utility for Classic Amiga Systems",
+      "stars": 61,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "remorses/playwriter": {
+      "name": "remorses/playwriter",
+      "url": "https://github.com/remorses/playwriter",
+      "description": "The better playwright MCP: works as a browser extension. No context bloat. More capable.",
+      "stars": 733,
+      "language": "",
+      "topics": [
+        "mcp",
+        "playwright"
+      ],
+      "last_updated": ""
+    },
+    "ridafkih/keeper.sh": {
+      "name": "ridafkih/keeper.sh",
+      "url": "https://github.com/ridafkih/keeper.sh",
+      "description": "A monorepository for (time)keeper\u2014an open-source calendar synchronization and booking tool.",
+      "stars": 244,
+      "language": "",
+      "topics": [
+        "sync",
+        "typescript",
+        "calendar",
+        "nextjs",
+        "ical",
+        "ics",
+        "bun"
+      ],
+      "last_updated": ""
+    },
+    "rommapp/romm": {
+      "name": "rommapp/romm",
+      "url": "https://github.com/rommapp/romm",
+      "description": "A beautiful, powerful, self-hosted rom manager and player.",
+      "stars": 7400,
+      "language": "",
+      "topics": [
+        "open-source",
+        "emulation",
+        "self-hosted",
+        "retrogaming",
+        "rommapp"
+      ],
+      "last_updated": ""
+    },
+    "rufftruffles/spameater": {
+      "name": "rufftruffles/spameater",
+      "url": "https://github.com/rufftruffles/spameater",
+      "description": "Secure temporary email service with auto-deletion. ModSecurity WAF protected.",
+      "stars": 172,
+      "language": "",
+      "topics": [
+        "nodejs",
+        "security",
+        "privacy",
+        "mail",
+        "email",
+        "disposable-email",
+        "self-hosted",
+        "smtp",
+        "haraka",
+        "temporary-email"
+      ],
+      "last_updated": ""
+    },
+    "sammwyy/NRelay": {
+      "name": "sammwyy/NRelay",
+      "url": "https://github.com/sammwyy/NRelay",
+      "description": "W.I.P Ngrok Alternative: Self-hosted and open-source OOB reverse tunnel (TCP/UDP/SNI/HTTP/MC)",
+      "stars": 86,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "samwho/llmwalk": {
+      "name": "samwho/llmwalk",
+      "url": "https://github.com/samwho/llmwalk",
+      "description": "Explore the answer-space of open LLMs",
+      "stars": 179,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "sassanix/Warracker": {
+      "name": "sassanix/Warracker",
+      "url": "https://github.com/sassanix/Warracker",
+      "description": "\ud83d\udee1\ufe0f Warracker is an open source, self-hostable warranty tracker to monitor expirations, store receipts, files. You own the data, your rules!",
+      "stars": 1200,
+      "language": "",
+      "topics": [
+        "open-source",
+        "self-hosted",
+        "web-application",
+        "asset-tracker",
+        "warranty-management",
+        "warranty-tracker"
+      ],
+      "last_updated": ""
+    },
+    "secluso/secluso": {
+      "name": "secluso/secluso",
+      "url": "https://github.com/secluso/secluso",
+      "description": "A privacy-preserving home security camera that uses end-to-end encryption. (Secluso was previously named Privastead.)",
+      "stars": 1100,
+      "language": "",
+      "topics": [
+        "alternative",
+        "security",
+        "privacy",
+        "camera",
+        "home",
+        "raspberrypi",
+        "ip-camera",
+        "self-hosted",
+        "pi",
+        "ring"
+      ],
+      "last_updated": ""
+    },
+    "sethcottle/littlelink": {
+      "name": "sethcottle/littlelink",
+      "url": "https://github.com/sethcottle/littlelink",
+      "description": "A lightweight DIY Linktree alternative.",
+      "stars": 2800,
+      "language": "",
+      "topics": [
+        "css",
+        "html",
+        "links",
+        "personal-website",
+        "self-hosted",
+        "linktree",
+        "linktree-alternative",
+        "littlelink"
+      ],
+      "last_updated": ""
+    },
+    "shuxueshuxue/SpexFlow": {
+      "name": "shuxueshuxue/SpexFlow",
+      "url": "https://github.com/shuxueshuxue/SpexFlow",
+      "description": "Node-based workflow for orchestrating codebase context and specifications for AI agents.",
+      "stars": 141,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "sigridjineth/agentjson": {
+      "name": "sigridjineth/agentjson",
+      "url": "https://github.com/sigridjineth/agentjson",
+      "description": "The parser that repairs broken JSON output for AI Agent Pipelines",
+      "stars": 83,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "siinghd/yourinfo": {
+      "name": "siinghd/yourinfo",
+      "url": "https://github.com/siinghd/yourinfo",
+      "description": "Real-time browser fingerprinting demo with cross-browser tracking, behavioral analysis, Grok AI profiling, and interactive 3D globe visualization",
+      "stars": 291,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "simonw/justjshtml": {
+      "name": "simonw/justjshtml",
+      "url": "https://github.com/simonw/justjshtml",
+      "description": "JavaScript port of EmilStenstrom/justhtml",
+      "stars": 152,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "simular-ai/Agent-S": {
+      "name": "simular-ai/Agent-S",
+      "url": "https://github.com/simular-ai/Agent-S",
+      "description": "Agent S: an open agentic framework that uses computers like a human",
+      "stars": 9200,
+      "language": "",
+      "topics": [
+        "memory",
+        "planning",
+        "cua",
+        "ai-agents",
+        "grounding",
+        "computer-automation",
+        "mllm",
+        "retrieval-augmented-generation",
+        "in-context-reinforcement-learning",
+        "agent-computer-interface"
+      ],
+      "last_updated": ""
+    },
+    "smart-mcp-proxy/mcpproxy-go": {
+      "name": "smart-mcp-proxy/mcpproxy-go",
+      "url": "https://github.com/smart-mcp-proxy/mcpproxy-go",
+      "description": "Supercharge AI Agents, Safely",
+      "stars": 105,
+      "language": "",
+      "topics": [
+        "security",
+        "ai",
+        "mcp",
+        "ai-agents",
+        "mcp-server"
+      ],
+      "last_updated": ""
+    },
+    "steipete/clawdis": {
+      "name": "steipete/clawdis",
+      "url": "https://github.com/steipete/clawdis",
+      "description": "Your own personal AI assistant. Talk via WhatsApp, Telegram or Web.",
+      "stars": 898,
+      "language": "",
+      "topics": [
+        "relay",
+        "whatsapp"
+      ],
+      "last_updated": ""
+    },
+    "steipete/summarize": {
+      "name": "steipete/summarize",
+      "url": "https://github.com/steipete/summarize",
+      "description": "Point at any URL or file. Get the gist.",
+      "stars": 480,
+      "language": "",
+      "topics": [
+        "cli",
+        "typescript",
+        "ai",
+        "summarize"
+      ],
+      "last_updated": ""
+    },
+    "steveiliop56/tinyauth": {
+      "name": "steveiliop56/tinyauth",
+      "url": "https://github.com/steveiliop56/tinyauth",
+      "description": "The simplest way to protect your apps with a login screen.",
+      "stars": 6600,
+      "language": "",
+      "topics": [
+        "nginx",
+        "golang",
+        "middleware",
+        "authentication",
+        "selfhosted",
+        "totp",
+        "caddy",
+        "sso",
+        "2fa",
+        "typescipt"
+      ],
+      "last_updated": ""
+    },
+    "stoolap/stoolap": {
+      "name": "stoolap/stoolap",
+      "url": "https://github.com/stoolap/stoolap",
+      "description": "A Modern Embedded SQL Database written in Rust",
+      "stars": 380,
+      "language": "",
+      "topics": [
+        "rust",
+        "sql",
+        "database",
+        "mvcc",
+        "embedded-sql"
+      ],
+      "last_updated": ""
+    },
+    "superstarryeyes/hys": {
+      "name": "superstarryeyes/hys",
+      "url": "https://github.com/superstarryeyes/hys",
+      "description": "Terminal RSS Reader for Digital Minimalists in Zig \u2014 Tool for Escaping the Doomscroll",
+      "stars": 226,
+      "language": "",
+      "topics": [
+        "cli",
+        "rss",
+        "terminal",
+        "zig",
+        "rss-reader",
+        "tui",
+        "reader",
+        "digest",
+        "minimalism",
+        "digital-minimalism"
+      ],
+      "last_updated": ""
+    },
+    "symbolicsoft/folder.zone": {
+      "name": "symbolicsoft/folder.zone",
+      "url": "https://github.com/symbolicsoft/folder.zone",
+      "description": "Share end-to-end encrypted folders live",
+      "stars": 74,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "sysadminsmedia/homebox": {
+      "name": "sysadminsmedia/homebox",
+      "url": "https://github.com/sysadminsmedia/homebox",
+      "description": "A continuation of HomeBox the inventory and organization system built for the Home User",
+      "stars": 4700,
+      "language": "",
+      "topics": [
+        "inventory",
+        "selfhosted",
+        "hacktoberfest",
+        "homebox"
+      ],
+      "last_updated": ""
+    },
+    "tasselx/Keyden": {
+      "name": "tasselx/Keyden",
+      "url": "https://github.com/tasselx/Keyden",
+      "description": "Keyden is a clean and elegant macOS menu bar TOTP authenticator \u2014 securely store secrets in macOS Keychain, add accounts via QR code scanning, and copy codes with one click . Keyden \u662f\u4e00\u6b3e\u7b80\u6d01\u4f18\u96c5\u7684 macOS \u83dc\u5355\u680f TOTP \u9a8c\u8bc1\u5668\u2014\u2014\u5bc6\u94a5\u5b89\u5168\u5b58\u50a8\u4e8e macOS \u94a5\u5319\u4e32\uff0c\u652f\u6301\u626b\u7801\u6dfb\u52a0\u8d26\u53f7\u4e0e\u4e00\u952e\u590d\u5236\u9a8c\u8bc1\u7801",
+      "stars": 192,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "tddworks/ClaudeBar": {
+      "name": "tddworks/ClaudeBar",
+      "url": "https://github.com/tddworks/ClaudeBar",
+      "description": "A macOS menu bar application that monitors AI coding assistant usage quotas. Keep track of your Claude, Codex, Antigravity ,and Gemini usage at a glance.",
+      "stars": 326,
+      "language": "",
+      "topics": [
+        "gemini",
+        "codex",
+        "claude",
+        "githubcopilot",
+        "glm4",
+        "antigravity",
+        "claude-code"
+      ],
+      "last_updated": ""
+    },
+    "technomancer702/nodecast-tv": {
+      "name": "technomancer702/nodecast-tv",
+      "url": "https://github.com/technomancer702/nodecast-tv",
+      "description": "A self-hosted web application that lets you stream Live TV, Movies, and Series from your Xtream Codes or M3U provider directly in your browser. It's built with performance in mind and handles large libraries smoothly.",
+      "stars": 499,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "thedotmack/claude-mem": {
+      "name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+      "stars": 9700,
+      "language": "",
+      "topics": [
+        "ai",
+        "sqlite",
+        "embeddings",
+        "artificial-intelligence",
+        "ai-agents",
+        "claude",
+        "memory-engine",
+        "long-term-memory",
+        "rag",
+        "anthropic"
+      ],
+      "last_updated": ""
+    },
+    "tianchangNorth/pocket-mocker": {
+      "name": "tianchangNorth/pocket-mocker",
+      "url": "https://github.com/tianchangNorth/pocket-mocker",
+      "description": "In-page HTTP controller for frontend development. Intercept, modify, and simulate API responses directly in the browser.",
+      "stars": 502,
+      "language": "",
+      "topics": [
+        "javascript",
+        "mock",
+        "api",
+        "http",
+        "typescript",
+        "web",
+        "vue",
+        "proxy",
+        "devtools",
+        "svelte"
+      ],
+      "last_updated": ""
+    },
+    "timothepoznanski/poznote": {
+      "name": "timothepoznanski/poznote",
+      "url": "https://github.com/timothepoznanski/poznote",
+      "description": "Poznote is a lightweight, open-source personal note-taking and documentation platform.",
+      "stars": 368,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "tjnull/Ludus-FastMCP": {
+      "name": "tjnull/Ludus-FastMCP",
+      "url": "https://github.com/tjnull/Ludus-FastMCP",
+      "description": "Ludus FastMCP enables AI-powered management of Ludus cyber ranges through natural language commands. The server exposes **157 tools** across 15 modules for range lifecycle management, scenario deployment, template creation, Ansible role management, and security monitoring integration.",
+      "stars": 63,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "tobi/AudioPriorityBar": {
+      "name": "tobi/AudioPriorityBar",
+      "url": "https://github.com/tobi/AudioPriorityBar",
+      "description": "A native macOS menu bar app for managing audio device priorities",
+      "stars": 440,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "tonisives/ovim": {
+      "name": "tonisives/ovim",
+      "url": "https://github.com/tonisives/ovim",
+      "description": "macOS system wide vim mode",
+      "stars": 324,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "validatedev/BrewServicesManager": {
+      "name": "validatedev/BrewServicesManager",
+      "url": "https://github.com/validatedev/BrewServicesManager",
+      "description": "A macOS menu bar app for managing Homebrew services",
+      "stars": 76,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "vivienhenz24/fuzzy-canary": {
+      "name": "vivienhenz24/fuzzy-canary",
+      "url": "https://github.com/vivienhenz24/fuzzy-canary",
+      "description": "Poor-man's solution to stopping AI companies from scraping your blog",
+      "stars": 187,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "voidauth/voidauth": {
+      "name": "voidauth/voidauth",
+      "url": "https://github.com/voidauth/voidauth",
+      "description": "Single Sign-On for Your Self-Hosted Universe",
+      "stars": 1400,
+      "language": "",
+      "topics": [
+        "docker",
+        "security",
+        "authentication",
+        "selfhosted",
+        "sso",
+        "oidc",
+        "oidc-provider",
+        "proxy-auth"
+      ],
+      "last_updated": ""
+    },
+    "waynesutton/markdown-site": {
+      "name": "waynesutton/markdown-site",
+      "url": "https://github.com/waynesutton/markdown-site",
+      "description": "An open-source publishing framework built for AI agents and developers to ship websites, docs, or blogs. Write markdown, sync from the terminal. Your content is instantly available to browsers, LLMs, and AI agents. Built on Convex and Netlify.",
+      "stars": 464,
+      "language": "",
+      "topics": [
+        "markdown",
+        "open-source",
+        "cms",
+        "sync",
+        "convex"
+      ],
+      "last_updated": ""
+    },
+    "wizarrrr/wizarr": {
+      "name": "wizarrrr/wizarr",
+      "url": "https://github.com/wizarrrr/wizarr",
+      "description": "Wizarr is an advanced user invitation and management system for Jellyfin, Plex, Emby etc.",
+      "stars": 2500,
+      "language": "",
+      "topics": [
+        "plex",
+        "management",
+        "selfhosted",
+        "user",
+        "emby",
+        "inviter",
+        "jellyfin"
+      ],
+      "last_updated": ""
+    },
+    "wzzheng/DVGT": {
+      "name": "wzzheng/DVGT",
+      "url": "https://github.com/wzzheng/DVGT",
+      "description": "Visual Geometry Transformer for Autonomous Driving",
+      "stars": 128,
+      "language": "",
+      "topics": [
+        "autonomous-driving",
+        "visual-geometry"
+      ],
+      "last_updated": ""
+    },
+    "yashwanthkkn/spector": {
+      "name": "yashwanthkkn/spector",
+      "url": "https://github.com/yashwanthkkn/spector",
+      "description": "A lightweight network and dependency inspector for ASP.NET Core applications. Spector captures HTTP traces (incoming and outgoing requests) and provides a real-time web UI for monitoring and debugging.",
+      "stars": 139,
+      "language": "",
+      "topics": [],
+      "last_updated": ""
+    },
+    "yusing/godoxy": {
+      "name": "yusing/godoxy",
+      "url": "https://github.com/yusing/godoxy",
+      "description": "High-performance reverse proxy and container orchestrator for self-hosters",
+      "stars": 2700,
+      "language": "",
+      "topics": [
+        "go",
+        "letsencrypt",
+        "docker",
+        "golang",
+        "microservice",
+        "homepage",
+        "self-hosted",
+        "reverse-proxy",
+        "startpage"
+      ],
+      "last_updated": ""
+    }
+  },
+  "video_mapping": {
+    "GitHub Trending Today #16: NodeCast TV, mapcn, TuxMate, Keeper, chess-tui, Rackula, BackApp, witr": {
+      "url": "https://www.youtube.com/watch?v=TEFl-vVbHrE",
+      "repos": [
+        "moayuisuda/two-moons",
+        "jvdillon/netv",
+        "nguyenphutrong/quotio",
+        "HKUDS/DeepTutor",
+        "popovicu/ultimate-linux",
+        "tobi/AudioPriorityBar",
+        "tianchangNorth/pocket-mocker",
+        "kavehtehrani/cloudflare-speed-cl",
+        "f1shy-dev/distracted",
+        "emerysilb/immibridge",
+        "kubeden/clopus-watcher",
+        "thomas-mauran/chess-tu",
+        "Finsys/dockhand",
+        "meodai/dittoTones",
+        "AnmolSaini16/mapcn",
+        "chrisgreg/fy",
+        "Sharp-ML/SHARP-ML",
+        "RanvirRox/EkaKey-autocorrect-globally",
+        "RackulaLives/Rackula",
+        "rcarmo/PhotosExpor",
+        "ikwerre-dev/EmojiDB",
+        "letieu/jira.nvim",
+        "emiliioaguirre/youtube-live-tts",
+        "abusoww/tuxmate",
+        "technomancer702/nodecast-tv",
+        "ridafkih/keeper.sh",
+        "Dennis960/BackApp",
+        "pranshuparmar/witr",
+        "5ocworkshop/bgraph",
+        "k1LoW/git-w"
+      ]
+    },
+    "GitHub Trending Weekly #16: IsoCity, Trafexia, unredact, MicroQuickJS, StoryMem, Kaset, Tambourine": {
+      "url": "https://www.youtube.com/watch?v=cnrbKwpOiCk",
+      "repos": [
+        "0x0funky/audioghost-a",
+        "FunAudioLLM/Fun-Audio-Cha",
+        "danieldev23/trafexia",
+        "sozercan/kase",
+        "symbolicsoft/folder.zone",
+        "antonmedv/textarea",
+        "amilich/isometric-city",
+        "validatedev/BrewServicesManager",
+        "BlessedRebuS/Krawl",
+        "bellard/mquickjs",
+        "shaankhosla/repea",
+        "kylehowells/swift-justhtml",
+        "eyeblech/cinecl",
+        "siinghd/yourinfo",
+        "Doriandarko/gemini-writer",
+        "kstonekuan/tambourine-voice",
+        "kebo-ai/kebo",
+        "hooosberg/WitNote",
+        "Imetomi/retro-futuristic-ui-design",
+        "leedrake5/unredac",
+        "abhishekkrthakur/NyRAG",
+        "LemonHX/Xmas.JS",
+        "steipete/summarize",
+        "leerob/pixo",
+        "IIIIQIIII/DramaBench",
+        "luxury-yacht/app",
+        "ahmetb/Iris",
+        "sammwyy/NRelay",
+        "Kevin-thu/StoryMem"
+      ]
+    },
+    "27 Trending Self-Hosted Projects on GitHub You NEED to Try": {
+      "url": "https://www.youtube.com/watch?v=5m9A3mBd4wA",
+      "repos": [
+        "evroon/bracke",
+        "tsirysndr/rockbox-z",
+        "pierridotite/stonks-dashboard",
+        "nook24/lagiden",
+        "secluso/secluso",
+        "rufftruffles/spameater",
+        "jeffvli/feishin",
+        "bert-mccutchen/oak",
+        "MightyMoud/sidekick",
+        "mayswind/ezbookkeepin",
+        "Smaug6739/Alexandrie",
+        "sysadminsmedia/homebox",
+        "Athou/commafeed",
+        "SimplePhotoGallery/core",
+        "connorgallopo/Tracearr",
+        "melodee-project/melodee",
+        "Taskosaur/Taskosaur",
+        "andrii-kryvoviaz/slink",
+        "Notifuse/notifuse",
+        "investbrainapp/investbrain",
+        "karakeep-app/karakeep",
+        "FOSSBilling/FOSSBillin",
+        "voidauth/voidauth",
+        "Volmarg/personal-management-system",
+        "wizarrrr/wizarr",
+        "Tiendil/feeds.fun",
+        "rommapp/romm"
+      ]
+    },
+    "GitHub Trending Today #15: tinypdf, Conductor, ovim, Lightron, History LLMs, Fuzzy Canary, ClaudeBar": {
+      "url": "https://www.youtube.com/watch?v=-aUHVOcsnRQ",
+      "repos": [
+        "QwenLM/Qwen-Image-Layered",
+        "tjnull/Ludus-FastMCP",
+        "vishkx/gitstory",
+        "Pinperepette/MacPersistenceChecker",
+        "ratava/lumina-energy-card",
+        "DGoettlich/history-llms",
+        "gemini-cli-extensions/conductor",
+        "lwj2015/lightron",
+        "vivienhenz24/fuzzy-canary",
+        "privatenumber/poof",
+        "AIM-Intelligence/video2robo",
+        "leereilly/gh-yule-lo",
+        "tddworks/ClaudeBar",
+        "tasselx/Keyden",
+        "Lulzx/tinypdf",
+        "enoch85/bazarr-jellyfin",
+        "glittercowboy/get-shit-done",
+        "tonisives/ovim",
+        "wzzheng/DVGT",
+        "EthanAlgoX/LLM-TradeBo",
+        "MineDojo/NitroGen",
+        "simonw/justjshtml",
+        "SOORAJTS2001/gazetteer",
+        "RuiningLi/particulate",
+        "mmarinovic/tailwindsql",
+        "pPetrichor/WorldCanvas",
+        "buildermethods/design-os",
+        "farinchan/chatery_whatsapp",
+        "elliotttate/CoverFlowFinder"
+      ]
+    },
+    "GitHub Trending Weekly #15: Hys, RSC Explorer, Ekphos, tsql, sqlit, ml-sharp, Mosaico, picknplace.js": {
+      "url": "https://www.youtube.com/watch?v=LqLk2TBeAmA",
+      "repos": [
+        "Yuri-NagaSaki/CattoPic",
+        "hanebox/ekphos",
+        "cesarferreira/needle",
+        "fcoury/tsql",
+        "Zephyr3311/Tauri-Deduper",
+        "sigridjineth/agentjson",
+        "Noumena-Network/nmoe",
+        "Maxteabag/sql",
+        "superstarryeyes/hys",
+        "TPGLLC-US/create-real-simple-roadmap",
+        "PanSalut/Koffan",
+        "AshkanYarmoradi/go-invoice-ninja",
+        "mdsaban/universal-app-opener",
+        "steipete/gogcl",
+        "Gentleman-Programming/gentleman-guardian-angel",
+        "eqtylab/agent-console",
+        "productdevbook/port-killer",
+        "apple/ml-sharp",
+        "dcrebbin/cursor-unchained",
+        "mosaico-labs/mosaico",
+        "jgthms/picknplace.js",
+        "shuxueshuxue/SpexFlow",
+        "danja/dogalo",
+        "paoloronco/Lynx",
+        "gaearon/rscexplorer",
+        "yashwanthkkn/spector",
+        "OskarGroth/MaterialView"
+      ]
+    },
+    "26 Trending Self-Hosted Projects on GitHub You Need in 2025": {
+      "url": "https://www.youtube.com/watch?v=QE4oonS2Gs4",
+      "repos": [
+        "sassanix/Warracker",
+        "Sync-in/server",
+        "fosrl/pangolin",
+        "nicotsx/zerobyte",
+        "journiv/journiv-app",
+        "adomi-io/listing-lab",
+        "Dispatcharr/Dispatcharr",
+        "steveiliop56/tinyauth",
+        "timothepoznanski/poznote",
+        "DRYTRIX/TimeTracker",
+        "pocket-id/pocket-id",
+        "ironcalc/IronCalc",
+        "MoldyTaint/Cinephage",
+        "getarcaneapp/arcane",
+        "PatchMon/PatchMon",
+        "rcourtman/Pulse",
+        "yusing/godoxy",
+        "sethcottle/littlelink",
+        "mvfc/backvaul",
+        "fscorrupt/Posterizarr",
+        "clemcer/loggifly",
+        "maxdorninger/MediaManager",
+        "johnwarne/upvote-rss",
+        "papra-hq/papra",
+        "LogicLabs-OU/OpenArchiver",
+        "henrygd/beszel"
+      ]
+    },
+    "GitHub Trending Today #14: Tock, CLAWDIS, Chorus, macUSB, tenk, ProxyChecker, Stepifi, toMCP, shout": {
+      "url": "https://www.youtube.com/watch?v=BdR4STPI2ns",
+      "repos": [
+        "waynesutton/markdown-site",
+        "dsebastien/obsidian-life-tracker-base-view",
+        "voron69-bit/Stepif",
+        "joelhooks/pdf-brain",
+        "0x77dev/pdf-sign",
+        "Maxteabag/sql",
+        "genoshide/mention-network-bo",
+        "Stallion77RepoOfficial/MetalGoose",
+        "Ami3466/tomcp",
+        "alexcding/gemini-desktop-mac",
+        "Kruszoneq/macUSB",
+        "meltylabs/chorus",
+        "samwho/llmwalk",
+        "alorak/csvx",
+        "ralliesai/tenk",
+        "facebookresearch/spider",
+        "Suvink/cut-it-ou",
+        "kriuchkov/tock",
+        "robzolkos/shou",
+        "ehsanghaffar/einu",
+        "Hoantrbl/SeeTrek",
+        "NotAnyoneMe/ProxyChecker",
+        "adubovskoy/dimandocs",
+        "ksanjeev284/reddit-universal-scraper",
+        "steipete/clawdis",
+        "gustavosett/Windows-11-Clipboard-History-For-Linux",
+        "pinchen147/PageFlow"
+      ]
+    },
+    "25 AI agent projects: Julep, Big-AGI, AnyTool, playwriter, vibe-kanban, Agent S, potpie, liveblocks": {
+      "url": "https://www.youtube.com/watch?v=-TT-sHAuljs",
+      "repos": [
+        "enricoros/big-AGI",
+        "Klavis-AI/klavis",
+        "thedotmack/claude-mem",
+        "BloopAI/vibe-kanban",
+        "automazeio/ccpm",
+        "GH05TCREW/ghostcrew",
+        "code-yeongyu/oh-my-opencode",
+        "dhanababum/supermcp",
+        "potpie-ai/potpie",
+        "MemMachine/MemMachine",
+        "szymdzum/browser-debugger-cl",
+        "agno-agi/agno",
+        "HKUDS/AnyTool",
+        "simular-ai/Agent-S",
+        "bolna-ai/bolna",
+        "smart-mcp-proxy/mcpproxy-go",
+        "bubblelabai/BubbleLab",
+        "neomjs/neo",
+        "kortix-ai/suna",
+        "julep-ai/julep",
+        "liveblocks/liveblocks",
+        "n8n-io/self-hosted-ai-starter-k",
+        "MervinPraison/PraisonAI",
+        "InsForge/InsForge",
+        "remorses/playwriter"
+      ]
+    },
+    "GitHub Trending Weekly #14: NetVisor, sv-excel-agent, Open Scouts, MiddleQuit, stoolap, Dockerlings": {
+      "url": "https://www.youtube.com/watch?v=oB9Ou7k-24Q",
+      "repos": [
+        "SylvianAI/sv-excel-agen",
+        "terry90/soulbee",
+        "amirrezasalimi/comfyEz",
+        "ZonD80/familycall",
+        "andrewmd5/dawn",
+        "coollabsio/coolpack",
+        "mayanayza/netvisor",
+        "maxgfr/csv-ai-analyzer",
+        "gommzystudio/device-activity-tracker",
+        "illarion/lockenv",
+        "deep-div/Cold-Email-Automation",
+        "blas0/Severance",
+        "LoopyDev/MiddleQu",
+        "furkan/dockerlings",
+        "ArtificialAnalysis/Stirrup",
+        "reinauer/xsysinfo",
+        "firecrawl/open-scouts",
+        "farouqaldori/claude-island",
+        "MedChaouch/Puzld.a",
+        "Vanyoo/realtime-subtitle",
+        "aree6/HevyAnalytics",
+        "karpathy/hn-time-capsule",
+        "stoolap/stoolap",
+        "gptguy/silentkeys",
+        "YusufCeng1z/svelte-bash"
+      ]
+    }
+  }
+}
